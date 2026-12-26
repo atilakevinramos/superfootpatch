@@ -1,3 +1,9 @@
+// ======================================================
+// CLUBE, COMISSÃO TÉCNICA, LIGAS, NOTÍCIAS E EDITOR
+// Reúne sistemas da tela Clube, auxiliares, ligas,
+// importação/edição de elencos e notícias da temporada.
+// O arquivo tem responsabilidades variadas e integrações.
+// ======================================================
 /* ===== Aba Clube: Estádio + Base + Treino + Finanças ===== */
 const mEst=n=>n.toFixed(2)+'M';
 function tkP(){S.tkp=S.tkp||{};return S.tkp[S.u]=S.tkp[S.u]||{}}

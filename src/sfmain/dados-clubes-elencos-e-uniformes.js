@@ -1,4 +1,10 @@
 
+// ======================================================
+// DADOS DE CLUBES, ELENCOS, CARACTERÍSTICAS E UNIFORMES
+// Reúne registros-base e ferramentas usadas na criação,
+// apresentação e organização das equipes e jogadores.
+// A posição deste arquivo no bundle deve ser preservada.
+// ======================================================
 const CL=[
 ['Flamengo','A',59,'Maracanã',78838,'Leonardo Jardim','APedro,MLucas Paquetá,MArrascaeta,GRossi,DLéo Pereira,DLéo Ortiz,MJorginho,ASamuel Lino,MSaúl,MPulgar,MCarrascal,DAlex Sandro,DVarela,ABruno Henrique,AGonzalo Plata,DDanilo,DEmerson Royal,DAyrton Lucas,GAndrew,MDe la Cruz'],
 ['Palmeiras','A',58,'Allianz Parque',43713,'Abel Ferreira','AVitor Roque,AFlaco López,MJhon Arias,DGustavo Gómez,DMurilo,GCarlos Miguel,MAndreas Pereira,DPiquerez,DAlexander Barboza,MMarlon Freitas,MLucas Evangelista,AFelipe Anderson,DBruno Fuchs,DGiay,DKhellven,MMauricio,ARamón Sosa,DArthur,GMarcelo Lomba,MEmiliano Martínez,APaulinho,ALuighi'],

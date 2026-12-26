@@ -1,3 +1,9 @@
+// ======================================================
+// TRANSMISSÃO 2D, MORAL E PRELEÇÃO
+// Apresenta eventos do motor oficial em 2D e reúne
+// informações de moral, preleção e integrações relacionadas.
+// Os resultados continuam sendo decididos pelo motor oficial.
+// ======================================================
 /* ===== SuperFoot 2D: transmissão 2D da partida oficial =====
    O motor oficial continua decidindo tudo. O 2D recebe, minuto a minuto, o que aconteceu
    (gols, cartões, pênaltis, VAR, substituições, estatísticas) e encena. Enquanto ele está aberto,

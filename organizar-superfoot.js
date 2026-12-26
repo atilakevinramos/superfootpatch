@@ -12,14 +12,14 @@ const abertura = '<script type="text/sfmain" id="sfmain">';
 const fechamento = '</script>';
 
 const modulos = [
-  'parte-01.js',
-  'parte-02.js',
-  'parte-03.js',
-  'parte-04.js',
-  'parte-05.js',
-  'parte-06.js',
-  'parte-07.js',
-  'parte-08.js'
+  'dados-clubes-elencos-e-uniformes.js',
+  'motor-de-partidas-e-interface-ao-vivo.js',
+  'financas-carreira-e-historicos.js',
+  'desafios-online-mercado-e-transferencias.js',
+  'competicoes-copas-e-selecoes.js',
+  'persistencia-objetivos-base-e-eventos.js',
+  'clube-comissao-tecnica-ligas-e-editor.js',
+  'transmissao-2d-moral-e-prelecao.js'
 ];
 
 // Limites extraídos da versão original do seu GitHub.
@@ -119,14 +119,14 @@ const caminhoIndex = path.join(raiz, 'index.html');
 const pastaModulos = path.join(raiz, 'src', 'sfmain');
 
 const modulos = [
-  'parte-01.js',
-  'parte-02.js',
-  'parte-03.js',
-  'parte-04.js',
-  'parte-05.js',
-  'parte-06.js',
-  'parte-07.js',
-  'parte-08.js'
+  'dados-clubes-elencos-e-uniformes.js',
+  'motor-de-partidas-e-interface-ao-vivo.js',
+  'financas-carreira-e-historicos.js',
+  'desafios-online-mercado-e-transferencias.js',
+  'competicoes-copas-e-selecoes.js',
+  'persistencia-objetivos-base-e-eventos.js',
+  'clube-comissao-tecnica-ligas-e-editor.js',
+  'transmissao-2d-moral-e-prelecao.js'
 ];
 
 const abertura = '<script type="text/sfmain" id="sfmain">';
@@ -213,16 +213,10 @@ As partes foram extraídas diretamente do index.html original, mantendo
 a ordem e o conteúdo. Esta primeira etapa é uma divisão física do código,
 não uma reescrita das funções.
 
-ARQUIVOS
---------
-src/sfmain/parte-01.js
-src/sfmain/parte-02.js
-src/sfmain/parte-03.js
-src/sfmain/parte-04.js
-src/sfmain/parte-05.js
-src/sfmain/parte-06.js
-src/sfmain/parte-07.js
-src/sfmain/parte-08.js
+ARQUIVOS-FONTE
+--------------
+O mapa completo está em MAPA_DE_FUNCIONALIDADES.txt.
+O manual para iniciantes está em GUIA_DO_PROJETO_SUPERFOOT.txt.
 
 COMO ENCONTRAR UMA FUNCIONALIDADE
 ---------------------------------
@@ -236,26 +230,27 @@ do projeto e execute:
 
 node scripts/build-sfmain.js
 
-O montador reúne os oito arquivos na ordem correta e atualiza o bloco
-sfmain do index.html.
+O montador reúne os oito arquivos na ordem correta e atualiza
+src/sfmain.bundle.js, carregado pelo index.html.
 
 SEGURANÇA
 ---------
 O jogo depende de funções e variáveis compartilhadas. Por isso, os oito
 arquivos NÃO devem ser carregados como oito tags script independentes.
 
-O montador preserva um único bloco:
-<script type="text/sfmain" id="sfmain">
+O montador preserva um único bundle externo. Não transforme os arquivos
+em várias tags script independentes.
 
-Na primeira alteração efetiva do index.html, o montador cria:
-index.html.before-modularizacao.bak
+O arquivo organizar-superfoot.js é um extrator legado para uma versão antiga
+com código embutido no index.html. Não o execute nesta versão; use
+scripts/build-sfmain.js para compilar.
 
 Não apague esse backup até testar o jogo.
 
 IMPORTANTE
 ----------
 Não altere a ordem dos arquivos no montador.
-Faça uma mudança por vez e teste o jogo depois de reconstruir o index.html.
+Faça uma mudança por vez e teste o jogo depois de reconstruir o bundle.
 `;
 
 fs.mkdirSync(pastaModulos, { recursive: true });

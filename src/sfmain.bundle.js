@@ -1,4 +1,10 @@
 
+// ======================================================
+// DADOS DE CLUBES, ELENCOS, CARACTERÍSTICAS E UNIFORMES
+// Reúne registros-base e ferramentas usadas na criação,
+// apresentação e organização das equipes e jogadores.
+// A posição deste arquivo no bundle deve ser preservada.
+// ======================================================
 const CL=[
 ['Flamengo','A',59,'Maracanã',78838,'Leonardo Jardim','APedro,MLucas Paquetá,MArrascaeta,GRossi,DLéo Pereira,DLéo Ortiz,MJorginho,ASamuel Lino,MSaúl,MPulgar,MCarrascal,DAlex Sandro,DVarela,ABruno Henrique,AGonzalo Plata,DDanilo,DEmerson Royal,DAyrton Lucas,GAndrew,MDe la Cruz'],
 ['Palmeiras','A',58,'Allianz Parque',43713,'Abel Ferreira','AVitor Roque,AFlaco López,MJhon Arias,DGustavo Gómez,DMurilo,GCarlos Miguel,MAndreas Pereira,DPiquerez,DAlexander Barboza,MMarlon Freitas,MLucas Evangelista,AFelipe Anderson,DBruno Fuchs,DGiay,DKhellven,MMauricio,ARamón Sosa,DArthur,GMarcelo Lomba,MEmiliano Martínez,APaulinho,ALuighi'],
@@ -1064,6 +1070,12 @@ function dPick(t,ix,n){if(n<=0)return[];spFill(t.sq);const q=i=>t.sq[i],sp=x=>PO
 const out=[],tk=f=>{const i=ix.find(j=>!out.includes(j)&&f(q(j)));if(i!=null)out.push(i)};tk(x=>sp(x)=='LE');tk(x=>sp(x)=='LD');while(out.length<n){const i=ix.find(j=>!out.includes(j)&&sp(q(j))=='ZG');if(i==null)break;out.push(i)}for(const j of ix){if(out.length>=n)break;if(!out.includes(j))out.push(j)}return out}
 const spM=(a,b)=>a&&b&&a.p=='D'&&(a.sp||'ZG')==(b.sp||'ZG')?1:0;
 const tmSp=s=>{s=tmNorm(s||'');return/lateral dir|right.?back|ala dir|carrilero der|lateral derecho/.test(s)?'LD':/lateral esq|left.?back|ala esq|carrilero izq|lateral izquierdo/.test(s)?'LE':/zagueiro|centre.?back|center.?back|defensa central|defensor central|libero/.test(s)?'ZG':''};
+// ======================================================
+// MOTOR DE PARTIDAS E INTERFACE AO VIVO
+// Contém simulação, eventos, controles da partida,
+// escalação, táticas, substituições e telas relacionadas.
+// A ordem é importante: outras fontes ampliam esses sistemas.
+// ======================================================
 /* ===== Clubes com comissão técnica de elite (Flamengo, Palmeiras, Boca e River) quando são do computador:
    escalação mais esperta (poupa quem está cansado e escolhe a formação que melhor encaixa no elenco)
    e técnico mais atento na partida (muda a tática e substitui mais cedo e na hora certa). Não mexe na força dos jogadores. ===== */
@@ -1840,6 +1852,12 @@ function vElenco(){if(S.toyv)return toyView();const U=T[S.u],k=S.sk,srt=(x,y)=>S
 const L=[...U.sq].sort((x,y)=>'GDMA'.indexOf(x.p)-'GDMA'.indexOf(y.p)||srt(x,y)),th=(k,l)=>`<th class="s" onclick="S.sd=S.sk=='${k}'?-S.sd:-1;S.sk='${k}';render()">${l}</th>`;
 return`<div class="c"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><h3 style="margin:0;flex:1">Elenco (${L.length} jogadores)</h3><button class="sec" onclick="S.toyv=1;S.toyy=null;render()">⭐ Times do Ano</button>${(()=>{try{return localStorage.getItem('sf_dev')==='1'}catch(e){return false}})()?`<button class="sec" onclick="tmOpen(S.u)">📥 Importar Transfermarkt</button>`:''}</div><div class="stat" style="margin-bottom:10px"><div><span class="big">${M(U.sq.reduce((s,q)=>s+q.val,0))}</span>Valor do elenco</div><div><span class="big">${M(U.sq.reduce((s,q)=>s+q.sal,0)/1000)}</span>Folha mensal</div></div><div class="mu sm" style="margin-bottom:8px">💡 Clique em um jogador para vendê-lo (venda imediata ou leilão).</div><div class="w"><table><tr><th>Pos</th>${th('n','Nome')}<th>Caract.</th>${th('f','Força')}${th('age','Idade')}${th('sal','Salário (mil)')}${th('val','Valor (M)')}${th('g','Gols')}${th('a','Assist.')}${th('yc','CA')}${th('pk','Cobr.')}<th>Lid.</th>${th('r','Nota')}${th('en','Energia')}<th>Evol.</th><th>Status</th></tr>${L.map(q=>`<tr class="vr" onclick="vdOpen('${q.id}')" title="Clique para vender"><td><span class="pos p${q.p}">${posL(q)}</span></td><td>${phUI(q)}<span${q.joined==(S.sn||1)?' style="color:#ffe14d;font-weight:800"':''}>${nmS(q)}</span>${q===capt(U)?' <b title="Capitão">(C)</b>':''}</td><td>${trUI(q)}</td><td><b>${q.f}</b></td><td${q.age>=31?' class="lo" style="font-weight:800" title="31 anos ou mais"':''}>${q.age}</td><td>${q.sal}</td><td>${q.val}</td><td>${q.g}</td><td>${q.a}</td><td>${q.yc}</td><td>${q.pk}</td><td>${ldr(q)}</td><td>${q.j?f1(q.rs/q.j):'-'}</td><td>${q.en}%</td><td class="${dv(q)>0?'hi':dv(q)<0?'lo':''}">${dv(q)>0?'+':''}${dv(q)||'-'}</td><td class="${q.inj||q.susp?'lo':''}" title="${q.inj&&q.injN?q.injN:''}">${st(q)}</td></tr>`).join('')}</table></div></div>`}
 
+// ======================================================
+// FINANÇAS, CARREIRA, MERCADO DO USUÁRIO E HISTÓRICOS
+// Reúne patrocínios, telas de carreira, movimentações,
+// rankings e registros históricos ligados ao clube.
+// Há integrações com o mercado e com o salvamento.
+// ======================================================
 /* ===== FINANÇAS v2 + PATROCÍNIOS (master e material esportivo) ===== */
 const SPB={
 m:[['Coca-Cola',.95],['Netflix',.93],['Microsoft',.92],['Shopee',.74],['Itaú',.9],['Samsung',.88],['Petrobras',.85],['Ambev',.82],['Banco do Brasil',.8],['Caixa',.78],['Mercado Livre',.76],['Betano',.75],['Bet365',.72],['Casas Bahia',.7],['Magalu',.66],['Claro',.62],['Vivo',.6],['Superbet',.58],['Havaianas',.55],['Sportingbet',.52],['Azul',.5],['Sadia',.48],['Esportes da Sorte',.45],['KTO',.4],['Unimed',.38],['Sicredi',.34],['Novibet',.32],['Betnacional',.3],['Vai de Bet',.26],['Banrisul',.25],['Pixbet',.22],['Paraná Banco',.18]],
@@ -2677,6 +2695,12 @@ ${tl?`<div class="phs">Títulos</div>${tl}`:''}${al?`<div class="phs">Prêmios</
    Nada do modo desafio é salvo: a carreira e a Copa Fantasia não são tocadas. ===== */
 var DSF=null,DRX=null;
 const DSV=2,DSURL='https://superfoot.com.br/';
+// ======================================================
+// DESAFIOS ONLINE, MERCADO E TRANSFERÊNCIAS
+// Reúne integrações online, procura de jogadores,
+// regras de mercado e negociações entre clubes.
+// Mantém dependências com carreira, elencos e interface.
+// ======================================================
 /* ===== Desafio online (Supabase): código curto SF-XXXXXX guardado no servidor. Sem servidor, cai no código longo de sempre ===== */
 const SBU='https://zephhylqajkyrfyzbhad.supabase.co',SBK='sb_publishable_7Eoio1h3pbm25QB6Hib94w_S82BkJ9C';
 /* sfFetch: fetch com tempo limite. Alguns ambientes (pré-visualização, alguns apps/WebViews) não conseguem repassar o AbortSignal e dão "DataCloneError";
@@ -3541,6 +3565,12 @@ euBuild();try{cfBuild()}catch(e){console.warn('cfBuild',e)}try{ofBuild()}catch(e
 {let q=0;CAL.forEach(c=>{if(c.t=='C'&&c.p>=0&&q<7)c.ns=q++})}ncSetup();S.po=null;{const li=CAL.map(c=>c.t).lastIndexOf('L');CAL.splice(li+1,0,{t:'P',l:0},{t:'P',l:1})}CAL.push({t:'I',k:'IA'},{t:'I',k:'IB'},{t:'I',k:'ID'},{t:'I',k:'IC'},{t:'I',k:'I'});const cuS=i=>T[i].sq.reduce((a,q)=>a+q.f,0)/T[i].sq.length,cuQ=i=>T[i].cr??(100-cuS(i)),cuTop=(d,n)=>{let o=dq(d).sort((x,y)=>cuQ(x)-cuQ(y));if(o.includes(S.u)&&!o.slice(0,n).includes(S.u))o=[S.u,...o.filter(i=>i!=S.u)];return o.slice(0,n)},cuA=dq('A').sort((x,y)=>cuQ(x)-cuQ(y)),cuSo=[...cuA.slice(4),...dq('B'),...cuTop('C',10),...cuTop('D',6),...cuTop('R',4)].sort((x,y)=>cuS(y)-cuS(x)),cuUn=shuf(cuSo.slice(28));qBuild();
 S.cp={pre:cuSo.slice(0,28).map((b,i)=>({a:cuUn[i],b,g:[],w:null})),byes:cuA.slice(0,4),ph:[]};try{wcSetup()}catch(e){console.warn('wcSetup',e)}try{mcSetup()}catch(e){console.warn('mcSetup',e)}}
 
+// ======================================================
+// COMPETIÇÕES, COPAS, CALENDÁRIO E SELEÇÕES
+// Reúne torneios, classificações, avanço de temporadas,
+// telas de competição, seleções e premiações.
+// Outros arquivos acrescentam integrações de temporada.
+// ======================================================
 /* ===================== COPAS EUROPEIAS: UEFA CHAMPIONS LEAGUE (S.uc) e UEFA EUROPA LEAGUE (S.ue) =====================
    Mesmo formato nas duas (2024/25+): 36 clubes numa fase de liga única, 8 jogos (4 em casa, 4 fora) contra adversários
    sorteados por potes (2 de cada pote). 1º-8º direto às oitavas; 9º-24º playoffs (ida e volta, o mais bem classificado
@@ -4802,6 +4832,12 @@ let SVP=null,SVR=0,SVL=0;
 function save(){if(BULK||S.st=='live'||(S&&S.dz))return;try{rkAfterSave()}catch(e){}const k=FANT?FA_KEY:SK();if(SVP&&(SVP.k!==k||SVP.T!==T||SVP.S!==S||SVP.CAL!==CAL||SVP.FX!==FX||SVP.fa!==FANT))svNow();if(SVP)return;const P={k,fa:FANT,slot:SLOT,T,S,CAL,FX},now=Date.now();P.tm=setTimeout(svNow,Math.max(160,SVL+1500-now));SVP=P}
 function svNow(){const p=SVP;if(!p)return;SVP=null;clearTimeout(p.tm);if(p.S&&p.S.st=='live')return;SVL=Date.now();svWrite(p)}
 function svCancel(){if(SVP){clearTimeout(SVP.tm);SVP=null}}
+// ======================================================
+// PERSISTÊNCIA, OBJETIVOS, BASE E EVENTOS DE TEMPORADA
+// Contém serialização/migração de carreira, metas,
+// competições de base e ganchos de eventos sazonais.
+// Alterações aqui podem afetar saves já existentes.
+// ======================================================
 /* ===== SAVE COMPACTO (v56) =====
    Grava a carreira mais leve sem perder nada:
    - jogadores: campos com o valor de sempre (gols 0, lesão 0...) não são escritos; "_z" diz quais eram e eles voltam iguais ao abrir.
@@ -5490,6 +5526,12 @@ return`<div class="c hero"><div class="mu sm" style="letter-spacing:.08em;text-t
 <div class="c" style="margin-top:14px"><h3>Garotos da base</h3>${S.bx?`<div class="mom"><span class="mi">🌱</span><div>${S.bx}</div></div>`:''}${ys.length?ys.map(q=>`<div class="bty"><div>${phUI(q)}${pos(q)} ${nmS(q)} <span class="mu">${q.age} anos</span>${q.pot?`<div class="bbar"><i style="width:${Math.min(100,Math.round(q.f/q.pot*100))}%"></i></div>`:''}</div><div style="text-align:right"><b>${q.f}</b>${q.pot?` <span class="mu">/ ${stars(q.pot)}</span>${q.pot>=85?' 💎':''}`:''}<div style="margin-top:6px;display:flex;gap:6px;justify-content:flex-end"><button class="sec" style="font-size:12px;padding:4px 8px" onclick="bsPro('${q.id}');save();render()">⬆ Promover</button><button class="sec" style="font-size:12px;padding:4px 8px" onclick="if(confirm('Dispensar este garoto da base?')){bsDis('${q.id}');save();render()}">🗑 Dispensar</button></div></div></div>`).join(''):'<p class="mu">Ainda não há garotos da base no elenco. Eles chegam na virada de temporada ou pela peneira.</p>'}<p class="mu sm" style="margin-bottom:0">A barra mostra o quanto o garoto já evoluiu do caminho até o potencial dele. <b>Promover</b> tira da lista da base e mantém o selo 🏠 (cria da casa: em toda venda futura dele entre outros clubes, o seu clube recebe 5%). Aos 21 anos a promoção é automática.</p></div>`}
 
 
+// ======================================================
+// CLUBE, COMISSÃO TÉCNICA, LIGAS, NOTÍCIAS E EDITOR
+// Reúne sistemas da tela Clube, auxiliares, ligas,
+// importação/edição de elencos e notícias da temporada.
+// O arquivo tem responsabilidades variadas e integrações.
+// ======================================================
 /* ===== Aba Clube: Estádio + Base + Treino + Finanças ===== */
 const mEst=n=>n.toFixed(2)+'M';
 function tkP(){S.tkp=S.tkp||{};return S.tkp[S.u]=S.tkp[S.u]||{}}
@@ -7198,6 +7240,12 @@ newSeason=function(){
 window.sfNsBusy=()=>busy;
 })();
 
+// ======================================================
+// TRANSMISSÃO 2D, MORAL E PRELEÇÃO
+// Apresenta eventos do motor oficial em 2D e reúne
+// informações de moral, preleção e integrações relacionadas.
+// Os resultados continuam sendo decididos pelo motor oficial.
+// ======================================================
 /* ===== SuperFoot 2D: transmissão 2D da partida oficial =====
    O motor oficial continua decidindo tudo. O 2D recebe, minuto a minuto, o que aconteceu
    (gols, cartões, pênaltis, VAR, substituições, estatísticas) e encena. Enquanto ele está aberto,

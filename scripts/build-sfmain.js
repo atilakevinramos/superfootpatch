@@ -10,14 +10,14 @@ const pastaModulos = path.join(raiz, 'src', 'sfmain');
 const caminhoBundle = path.join(raiz, 'src', 'sfmain.bundle.js');
 
 const modulos = [
-  'parte-01.js',
-  'parte-02.js',
-  'parte-03.js',
-  'parte-04.js',
-  'parte-05.js',
-  'parte-06.js',
-  'parte-07.js',
-  'parte-08.js'
+  'dados-clubes-elencos-e-uniformes.js',
+  'motor-de-partidas-e-interface-ao-vivo.js',
+  'financas-carreira-e-historicos.js',
+  'desafios-online-mercado-e-transferencias.js',
+  'competicoes-copas-e-selecoes.js',
+  'persistencia-objetivos-base-e-eventos.js',
+  'clube-comissao-tecnica-ligas-e-editor.js',
+  'transmissao-2d-moral-e-prelecao.js'
 ];
 
 const abertura = '<script type="text/sfmain" id="sfmain">';
@@ -79,6 +79,25 @@ function gravarArquivo(caminho, conteudo) {
   fs.unlinkSync(temporario);
 }
 
+function conferirFontes(caminhoRaiz, codigoEsperado) {
+  const codigoAtual = modulos.map((nome) => {
+    const caminho = path.join(caminhoRaiz, 'src', 'sfmain', nome);
+
+    if (!fs.existsSync(caminho)) {
+      throw new Error('Arquivo-fonte não encontrado: ' + caminho);
+    }
+
+    return fs.readFileSync(caminho, 'utf8');
+  }).join('');
+
+  if (codigoAtual !== codigoEsperado) {
+    throw new Error(
+      'O bundle não corresponde à união ordenada das fontes. ' +
+      'Nenhum arquivo foi alterado.'
+    );
+  }
+}
+
 function executar() {
   console.log('');
   console.log('======================================');
@@ -110,6 +129,10 @@ function executar() {
     throw new Error('Os arquivos principais estão vazios.');
   }
 
+  if (codigoNovo.includes('</script>')) {
+    throw new Error('Encontrei um fechamento </script> no código-fonte. Nenhum arquivo foi alterado.');
+  }
+
   console.log('   Código reunido: ' + codigoNovo.length.toLocaleString('pt-BR') + ' caracteres.');
 
   console.log('');
@@ -122,6 +145,13 @@ function executar() {
   const jaMigrado =
     quantidadeBlocos === 0 &&
     html.includes("n.src='src/sfmain.bundle.js'");
+
+  if (quantidadeBlocos === 0 && !jaMigrado) {
+    throw new Error(
+      'Não encontrei o bloco sfmain nem a configuração externa esperada. ' +
+      'Nenhuma alteração foi feita.'
+    );
+  }
 
   if (quantidadeBlocos > 1) {
     throw new Error('Encontrei mais de um bloco sfmain. Nenhuma alteração foi feita.');
@@ -179,6 +209,8 @@ function executar() {
   } else {
     console.log('   O arquivo externo já está atualizado.');
   }
+
+  conferirFontes(raiz, codigoNovo);
 
   console.log('');
   console.log('4/5 - Reduzindo o index.html...');
@@ -254,7 +286,7 @@ function executar() {
   console.log(' ORGANIZACAO CONCLUIDA!');
   console.log('======================================');
   console.log('');
-  console.log('Os oito arquivos originais foram preservados.');
+  console.log('Os oito arquivos-fonte foram preservados e reunidos na ordem configurada.');
   console.log('O código principal agora está em um único arquivo externo.');
   console.log('O carregamento dos saves continua antes da inicialização do jogo.');
   console.log('');

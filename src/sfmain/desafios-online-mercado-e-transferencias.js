@@ -1,3 +1,9 @@
+// ======================================================
+// DESAFIOS ONLINE, MERCADO E TRANSFERÊNCIAS
+// Reúne integrações online, procura de jogadores,
+// regras de mercado e negociações entre clubes.
+// Mantém dependências com carreira, elencos e interface.
+// ======================================================
 /* ===== Desafio online (Supabase): código curto SF-XXXXXX guardado no servidor. Sem servidor, cai no código longo de sempre ===== */
 const SBU='https://zephhylqajkyrfyzbhad.supabase.co',SBK='sb_publishable_7Eoio1h3pbm25QB6Hib94w_S82BkJ9C';
 /* sfFetch: fetch com tempo limite. Alguns ambientes (pré-visualização, alguns apps/WebViews) não conseguem repassar o AbortSignal e dão "DataCloneError";

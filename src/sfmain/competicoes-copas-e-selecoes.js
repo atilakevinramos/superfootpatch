@@ -1,3 +1,9 @@
+// ======================================================
+// COMPETIÇÕES, COPAS, CALENDÁRIO E SELEÇÕES
+// Reúne torneios, classificações, avanço de temporadas,
+// telas de competição, seleções e premiações.
+// Outros arquivos acrescentam integrações de temporada.
+// ======================================================
 /* ===================== COPAS EUROPEIAS: UEFA CHAMPIONS LEAGUE (S.uc) e UEFA EUROPA LEAGUE (S.ue) =====================
    Mesmo formato nas duas (2024/25+): 36 clubes numa fase de liga única, 8 jogos (4 em casa, 4 fora) contra adversários
    sorteados por potes (2 de cada pote). 1º-8º direto às oitavas; 9º-24º playoffs (ida e volta, o mais bem classificado

@@ -1,53 +1,33 @@
 SUPERFOOT — ORGANIZAÇÃO DO CÓDIGO
 =================================
 
-O QUE FOI FEITO
+O código principal continua em oito arquivos JavaScript-fonte, agora com
+nomes que descrevem os temas predominantes. O montador os concatena em uma
+ordem fixa para preservar variáveis compartilhadas e integrações existentes.
+
+COMECE POR AQUI
 ---------------
-O código principal foi dividido em oito arquivos JavaScript.
-As partes foram extraídas diretamente do index.html original, mantendo
-a ordem e o conteúdo. Esta primeira etapa é uma divisão física do código,
-não uma reescrita das funções.
+GUIA_DO_PROJETO_SUPERFOOT.txt  Manual para iniciantes.
+MAPA_DE_FUNCIONALIDADES.txt   Índice dos sistemas, arquivos e dependências.
 
-ARQUIVOS
---------
-src/sfmain/parte-01.js
-src/sfmain/parte-02.js
-src/sfmain/parte-03.js
-src/sfmain/parte-04.js
-src/sfmain/parte-05.js
-src/sfmain/parte-06.js
-src/sfmain/parte-07.js
-src/sfmain/parte-08.js
+COMPILAÇÃO
+----------
+Edite os arquivos dentro de src/sfmain/ e execute na pasta principal:
 
-COMO ENCONTRAR UMA FUNCIONALIDADE
----------------------------------
-Use a busca do VS Code (Ctrl + Shift + F) para procurar o nome de uma
-função, texto da tela ou comentário. A busca deve incluir a pasta src/sfmain.
+npm run build
 
-COMO ATUALIZAR O INDEX.HTML
----------------------------
-Depois de editar e salvar os arquivos, abra o terminal na pasta principal
-do projeto e execute:
-
-node scripts/build-sfmain.js
-
-O montador reúne os oito arquivos na ordem correta e atualiza o bloco
-sfmain do index.html.
+O mesmo processo pode ser executado com node scripts/build-sfmain.js.
+Ele gera src/sfmain.bundle.js, que já é carregado pelo index.html.
+Não edite o bundle manualmente.
 
 SEGURANÇA
 ---------
-O jogo depende de funções e variáveis compartilhadas. Por isso, os oito
-arquivos NÃO devem ser carregados como oito tags script independentes.
+Não altere a ordem configurada em scripts/build-sfmain.js e não carregue
+cada fonte como uma tag script separada. O projeto depende de funções e
+variáveis compartilhadas e de integrações executadas em sequência.
 
-O montador preserva um único bloco:
-<script type="text/sfmain" id="sfmain">
+organizar-superfoot.js é um extrator legado de uma versão anterior do
+projeto; não o execute para compilar a versão atual.
 
-Na primeira alteração efetiva do index.html, o montador cria:
-index.html.before-modularizacao.bak
-
-Não apague esse backup até testar o jogo.
-
-IMPORTANTE
-----------
-Não altere a ordem dos arquivos no montador.
-Faça uma mudança por vez e teste o jogo depois de reconstruir o index.html.
+Faça uma mudança por vez, confira o resultado no Git e teste o jogo e os
+saves antes de considerar a alteração concluída.

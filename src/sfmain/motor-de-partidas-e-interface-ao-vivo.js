@@ -1,3 +1,9 @@
+// ======================================================
+// MOTOR DE PARTIDAS E INTERFACE AO VIVO
+// Contém simulação, eventos, controles da partida,
+// escalação, táticas, substituições e telas relacionadas.
+// A ordem é importante: outras fontes ampliam esses sistemas.
+// ======================================================
 /* ===== Clubes com comissão técnica de elite (Flamengo, Palmeiras, Boca e River) quando são do computador:
    escalação mais esperta (poupa quem está cansado e escolhe a formação que melhor encaixa no elenco)
    e técnico mais atento na partida (muda a tática e substitui mais cedo e na hora certa). Não mexe na força dos jogadores. ===== */

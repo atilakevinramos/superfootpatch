@@ -1,3 +1,9 @@
+// ======================================================
+// PERSISTÊNCIA, OBJETIVOS, BASE E EVENTOS DE TEMPORADA
+// Contém serialização/migração de carreira, metas,
+// competições de base e ganchos de eventos sazonais.
+// Alterações aqui podem afetar saves já existentes.
+// ======================================================
 /* ===== SAVE COMPACTO (v56) =====
    Grava a carreira mais leve sem perder nada:
    - jogadores: campos com o valor de sempre (gols 0, lesão 0...) não são escritos; "_z" diz quais eram e eles voltam iguais ao abrir.

@@ -1,3 +1,9 @@
+// ======================================================
+// FINANÇAS, CARREIRA, MERCADO DO USUÁRIO E HISTÓRICOS
+// Reúne patrocínios, telas de carreira, movimentações,
+// rankings e registros históricos ligados ao clube.
+// Há integrações com o mercado e com o salvamento.
+// ======================================================
 /* ===== FINANÇAS v2 + PATROCÍNIOS (master e material esportivo) ===== */
 const SPB={
 m:[['Coca-Cola',.95],['Netflix',.93],['Microsoft',.92],['Shopee',.74],['Itaú',.9],['Samsung',.88],['Petrobras',.85],['Ambev',.82],['Banco do Brasil',.8],['Caixa',.78],['Mercado Livre',.76],['Betano',.75],['Bet365',.72],['Casas Bahia',.7],['Magalu',.66],['Claro',.62],['Vivo',.6],['Superbet',.58],['Havaianas',.55],['Sportingbet',.52],['Azul',.5],['Sadia',.48],['Esportes da Sorte',.45],['KTO',.4],['Unimed',.38],['Sicredi',.34],['Novibet',.32],['Betnacional',.3],['Vai de Bet',.26],['Banrisul',.25],['Pixbet',.22],['Paraná Banco',.18]],
