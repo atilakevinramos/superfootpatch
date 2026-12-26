@@ -1,0 +1,942 @@
+LISTA DE CAMISAS DO SUPERFOOT
+
+Como usar:
+- Salve a camisa com o nome abaixo + -1 (casa) ou -2 (fora), em .png ou .webp.
+  Ex.: Flamengo  ->  flamengo-1.png  e  flamengo-2.png
+- Coloque o arquivo na pasta camisas/ (junto do index.html) e publique o site.
+- Só a -1? O time usa ela em casa e fora. Nenhuma? Fica a camisa desenhada.
+- Fundo transparente fica melhor. [OK] = já tem camisa.
+
+============================================================
+Série A  (20 clubes, 20 com camisa)
+============================================================
+[OK] Athletico-PR                     athletico-pr-1.png   athletico-pr-2.png
+[OK] Atlético-MG                      atletico-mg-1.png   atletico-mg-2.png
+[OK] Bahia                            bahia-1.png   bahia-2.png
+[OK] Botafogo                         botafogo-1.png   botafogo-2.png
+[OK] Chapecoense                      chapecoense-1.png   chapecoense-2.png
+[OK] Corinthians                      corinthians-1.png   corinthians-2.png
+[OK] Coritiba                         coritiba-1.png   coritiba-2.png
+[OK] Cruzeiro                         cruzeiro-1.png   cruzeiro-2.png
+[OK] Flamengo                         flamengo-1.png   flamengo-2.png
+[OK] Fluminense                       fluminense-1.png   fluminense-2.png
+[OK] Grêmio                           gremio-1.png   gremio-2.png
+[OK] Internacional                    internacional-1.png   internacional-2.png
+[OK] Mirassol                         mirassol-1.png   mirassol-2.png
+[OK] Palmeiras                        palmeiras-1.png   palmeiras-2.png
+[OK] Red Bull Bragantino              red-bull-bragantino-1.png   red-bull-bragantino-2.png
+[OK] Remo                             remo-1.png   remo-2.png
+[OK] Santos                           santos-1.png   santos-2.png
+[OK] São Paulo                        sao-paulo-1.png   sao-paulo-2.png
+[OK] Vasco da Gama                    vasco-da-gama-1.png   vasco-da-gama-2.png
+[OK] Vitória                          vitoria-1.png   vitoria-2.png
+
+============================================================
+Série B  (20 clubes, 20 com camisa)
+============================================================
+[OK] América-MG                       america-mg-1.png   america-mg-2.png
+[OK] Athletic-MG                      athletic-mg-1.png   athletic-mg-2.png
+[OK] Atlético-GO                      atletico-go-1.png   atletico-go-2.png
+[OK] Avaí                             avai-1.png   avai-2.png
+[OK] Botafogo-SP                      botafogo-sp-1.png   botafogo-sp-2.png
+[OK] Ceará                            ceara-1.png   ceara-2.png
+[OK] CRB                              crb-1.png   crb-2.png
+[OK] Criciúma                         criciuma-1.png   criciuma-2.png
+[OK] Cuiabá                           cuiaba-1.png   cuiaba-2.png
+[OK] Fortaleza                        fortaleza-1.png   fortaleza-2.png
+[OK] Goiás                            goias-1.png   goias-2.png
+[OK] Juventude                        juventude-1.png   juventude-2.png
+[OK] Londrina                         londrina-1.png   londrina-2.png
+[OK] Náutico                          nautico-1.png   nautico-2.png
+[OK] Novorizontino                    novorizontino-1.png   novorizontino-2.png
+[OK] Operário-PR                      operario-pr-1.png   operario-pr-2.png
+[OK] Ponte Preta                      ponte-preta-1.png   ponte-preta-2.png
+[OK] São Bernardo                     sao-bernardo-1.png   sao-bernardo-2.png
+[OK] Sport                            sport-1.png   sport-2.png
+[OK] Vila Nova                        vila-nova-1.png   vila-nova-2.png
+
+============================================================
+Série C  (20 clubes, 0 com camisa)
+============================================================
+     Amazonas                         amazonas-1.png   amazonas-2.png
+     Anápolis                         anapolis-1.png   anapolis-2.png
+     Barra                            barra-1.png   barra-2.png
+     Botafogo-PB                      botafogo-pb-1.png   botafogo-pb-2.png
+     Brusque                          brusque-1.png   brusque-2.png
+     Caxias                           caxias-1.png   caxias-2.png
+     Confiança                        confianca-1.png   confianca-2.png
+     Ferroviária                      ferroviaria-1.png   ferroviaria-2.png
+     Figueirense                      figueirense-1.png   figueirense-2.png
+     Floresta                         floresta-1.png   floresta-2.png
+     Guarani                          guarani-1.png   guarani-2.png
+     Inter de Limeira                 inter-de-limeira-1.png   inter-de-limeira-2.png
+     Itabaiana                        itabaiana-1.png   itabaiana-2.png
+     Ituano                           ituano-1.png   ituano-2.png
+     Maranhão                         maranhao-1.png   maranhao-2.png
+     Maringá                          maringa-1.png   maringa-2.png
+     Paysandu                         paysandu-1.png   paysandu-2.png
+     Santa Cruz                       santa-cruz-1.png   santa-cruz-2.png
+     Volta Redonda                    volta-redonda-1.png   volta-redonda-2.png
+     Ypiranga                         ypiranga-1.png   ypiranga-2.png
+
+============================================================
+Série D  (20 clubes, 0 com camisa)
+============================================================
+     ABC                              abc-1.png   abc-2.png
+     América-RN                       america-rn-1.png   america-rn-2.png
+     ASA                              asa-1.png   asa-2.png
+     Brasil de Pelotas                brasil-de-pelotas-1.png   brasil-de-pelotas-2.png
+     Brasiliense                      brasiliense-1.png   brasiliense-2.png
+     Central                          central-1.png   central-2.png
+     Cianorte                         cianorte-1.png   cianorte-2.png
+     CSA                              csa-1.png   csa-2.png
+     Ferroviário                      ferroviario-1.png   ferroviario-2.png
+     Gama                             gama-1.png   gama-2.png
+     Luverdense                       luverdense-1.png   luverdense-2.png
+     Madureira                        madureira-1.png   madureira-2.png
+     Marcílio Dias                    marcilio-dias-1.png   marcilio-dias-2.png
+     Noroeste                         noroeste-1.png   noroeste-2.png
+     Portuguesa                       portuguesa-1.png   portuguesa-2.png
+     Sampaio Corrêa                   sampaio-correa-1.png   sampaio-correa-2.png
+     Tombense                         tombense-1.png   tombense-2.png
+     Treze                            treze-1.png   treze-2.png
+     Uberlândia                       uberlandia-1.png   uberlandia-2.png
+     XV de Piracicaba                 xv-de-piracicaba-1.png   xv-de-piracicaba-2.png
+
+============================================================
+Regional (Brasil, sem divisão nacional)  (52 clubes, 0 com camisa)
+============================================================
+     Agro                             agro-1.png   agro-2.png
+     Águia de Marabá                  aguia-de-maraba-1.png   aguia-de-maraba-2.png
+     America-RJ                       america-rj-1.png   america-rj-2.png
+     Anapolina                        anapolina-1.png   anapolina-2.png
+     Aparecidense                     aparecidense-1.png   aparecidense-2.png
+     Bangu                            bangu-1.png   bangu-2.png
+     Baré                             bare-1.png   bare-2.png
+     Bataguassu                       bataguassu-1.png   bataguassu-2.png
+     Blumenau                         blumenau-1.png   blumenau-2.png
+     Cametá                           cameta-1.png   cameta-2.png
+     Capital                          capital-1.png   capital-2.png
+     Castanhal                        castanhal-1.png   castanhal-2.png
+     Ceilândia                        ceilandia-1.png   ceilandia-2.png
+     CRAC                             crac-1.png   crac-2.png
+     Desportiva Ferroviária           desportiva-ferroviaria-1.png   desportiva-ferroviaria-2.png
+     FC Cascavel                      fc-cascavel-1.png   fc-cascavel-2.png
+     GAS                              gas-1.png   gas-2.png
+     Gazin                            gazin-1.png   gazin-2.png
+     Guaporé                          guapore-1.png   guapore-2.png
+     Humaitá                          humaita-1.png   humaita-2.png
+     Íbis                             ibis-1.png   ibis-2.png
+     Ivinhema                         ivinhema-1.png   ivinhema-2.png
+     Jataiense                        jataiense-1.png   jataiense-2.png
+     Joinville                        joinville-1.png   joinville-2.png
+     Juventus                         juventus-1.png   juventus-2.png
+     Manauara                         manauara-1.png   manauara-2.png
+     Manaus                           manaus-1.png   manaus-2.png
+     Mixto                            mixto-1.png   mixto-2.png
+     Novo Hamburgo                    novo-hamburgo-1.png   novo-hamburgo-2.png
+     Operário-MS                      operario-ms-1.png   operario-ms-2.png
+     Paraná Clube                     parana-clube-1.png   parana-clube-2.png
+     Paulista                         paulista-1.png   paulista-2.png
+     Porto Vitória                    porto-vitoria-1.png   porto-vitoria-2.png
+     Pouso Alegre                     pouso-alegre-1.png   pouso-alegre-2.png
+     Rio Branco                       rio-branco-1.png   rio-branco-2.png
+     Rio Branco-ES                    rio-branco-es-1.png   rio-branco-es-2.png
+     Rondoniense                      rondoniense-1.png   rondoniense-2.png
+     Santa Catarina                   santa-catarina-1.png   santa-catarina-2.png
+     Santa Cruz-AC                    santa-cruz-ac-1.png   santa-cruz-ac-2.png
+     Santo André                      santo-andre-1.png   santo-andre-2.png
+     Santos-AP                        santos-ap-1.png   santos-ap-2.png
+     São Caetano                      sao-caetano-1.png   sao-caetano-2.png
+     São José                         sao-jose-1.png   sao-jose-2.png
+     São José-AP                      sao-jose-ap-1.png   sao-jose-ap-2.png
+     Sobradinho                       sobradinho-1.png   sobradinho-2.png
+     Tocantinópolis                   tocantinopolis-1.png   tocantinopolis-2.png
+     Trem                             trem-1.png   trem-2.png
+     Tuna Luso                        tuna-luso-1.png   tuna-luso-2.png
+     Uberaba                          uberaba-1.png   uberaba-2.png
+     União-TO                         uniao-to-1.png   uniao-to-2.png
+     URT                              urt-1.png   urt-2.png
+     Vitória-ES                       vitoria-es-1.png   vitoria-es-2.png
+
+============================================================
+Liga Argentina  (20 clubes, 20 com camisa)
+============================================================
+[OK] Argentinos Juniors               argentinos-juniors-1.png   argentinos-juniors-2.png
+[OK] Banfield                         banfield-1.png   banfield-2.png
+[OK] Belgrano                         belgrano-1.png   belgrano-2.png
+[OK] Boca Juniors                     boca-juniors-1.png   boca-juniors-2.png
+[OK] Defensa y Justicia               defensa-y-justicia-1.png   defensa-y-justicia-2.png
+[OK] Estudiantes                      estudiantes-1.png   estudiantes-2.png
+[OK] Gimnasia La Plata                gimnasia-la-plata-1.png   gimnasia-la-plata-2.png
+[OK] Huracán                          huracan-1.png   huracan-2.png
+[OK] Independiente                    independiente-1.png   independiente-2.png
+[OK] Independiente Rivadavia          independiente-rivadavia-1.png   independiente-rivadavia-2.png
+[OK] Lanús                            lanus-1.png   lanus-2.png
+[OK] Newell's Old Boys                newell-s-old-boys-1.png   newell-s-old-boys-2.png
+[OK] Platense                         platense-1.png   platense-2.png
+[OK] Racing Club                      racing-club-1.png   racing-club-2.png
+[OK] River Plate                      river-plate-1.png   river-plate-2.png
+[OK] Rosario Central                  rosario-central-1.png   rosario-central-2.png
+[OK] San Lorenzo                      san-lorenzo-1.png   san-lorenzo-2.png
+[OK] Talleres                         talleres-1.png   talleres-2.png
+[OK] Unión                            union-1.png   union-2.png
+[OK] Vélez Sarsfield                  velez-sarsfield-1.png   velez-sarsfield-2.png
+
+============================================================
+Liga Uruguaia  (16 clubes, 16 com camisa)
+============================================================
+[OK] Albion                           albion-1.png   albion-2.png
+[OK] Boston River                     boston-river-1.png   boston-river-2.png
+[OK] Central Español                  central-espanol-1.png   central-espanol-2.png
+[OK] Cerro                            cerro-1.png   cerro-2.png
+[OK] Cerro Largo                      cerro-largo-1.png   cerro-largo-2.png
+[OK] Danubio                          danubio-1.png   danubio-2.png
+[OK] Defensor Sporting                defensor-sporting-1.png   defensor-sporting-2.png
+[OK] Deportivo Maldonado              deportivo-maldonado-1.png   deportivo-maldonado-2.png
+[OK] Juventud                         juventud-1.png   juventud-2.png
+[OK] Liverpool (URU)                  liverpool-uru-1.png   liverpool-uru-2.png
+[OK] Montevideo City Torque           montevideo-city-torque-1.png   montevideo-city-torque-2.png
+[OK] Montevideo Wanderers             montevideo-wanderers-1.png   montevideo-wanderers-2.png
+[OK] Nacional (URU)                   nacional-uru-1.png   nacional-uru-2.png
+[OK] Peñarol                          penarol-1.png   penarol-2.png
+[OK] Progreso                         progreso-1.png   progreso-2.png
+[OK] Racing Montevideo                racing-montevideo-1.png   racing-montevideo-2.png
+
+============================================================
+Liga Boliviana  (16 clubes, 14 com camisa)
+============================================================
+     ABB                              abb-1.png   abb-2.png
+[OK] Always Ready                     always-ready-1.png   always-ready-2.png
+[OK] Aurora                           aurora-1.png   aurora-2.png
+[OK] Blooming                         blooming-1.png   blooming-2.png
+[OK] Bolívar                          bolivar-1.png   bolivar-2.png
+[OK] Guabirá                          guabira-1.png   guabira-2.png
+[OK] Gualberto Villarroel SJ          gualberto-villarroel-sj-1.png   gualberto-villarroel-sj-2.png
+[OK] Independiente Petrolero          independiente-petrolero-1.png   independiente-petrolero-2.png
+[OK] Nacional Potosí                  nacional-potosi-1.png   nacional-potosi-2.png
+[OK] Oriente Petrolero                oriente-petrolero-1.png   oriente-petrolero-2.png
+     Real Oruro                       real-oruro-1.png   real-oruro-2.png
+[OK] Real Potosí                      real-potosi-1.png   real-potosi-2.png
+[OK] San Antonio Bulo Bulo            san-antonio-bulo-bulo-1.png   san-antonio-bulo-bulo-2.png
+[OK] The Strongest                    the-strongest-1.png   the-strongest-2.png
+[OK] Tomayapo                         tomayapo-1.png   tomayapo-2.png
+[OK] Universitario de Vinto           universitario-de-vinto-1.png   universitario-de-vinto-2.png
+
+============================================================
+Liga Paraguaia  (12 clubes, 12 com camisa)
+============================================================
+[OK] Cerro Porteño                    cerro-porteno-1.png   cerro-porteno-2.png
+[OK] Guaraní (PAR)                    guarani-par-1.png   guarani-par-2.png
+[OK] Libertad                         libertad-1.png   libertad-2.png
+[OK] Nacional (PAR)                   nacional-par-1.png   nacional-par-2.png
+[OK] Olimpia                          olimpia-1.png   olimpia-2.png
+[OK] Recoleta FC                      recoleta-fc-1.png   recoleta-fc-2.png
+[OK] Rubio Ñu                         rubio-nu-1.png   rubio-nu-2.png
+[OK] Sportivo 2 de Mayo               sportivo-2-de-mayo-1.png   sportivo-2-de-mayo-2.png
+[OK] Sportivo Ameliano                sportivo-ameliano-1.png   sportivo-ameliano-2.png
+[OK] Sportivo Luqueño                 sportivo-luqueno-1.png   sportivo-luqueno-2.png
+[OK] Sportivo San Lorenzo             sportivo-san-lorenzo-1.png   sportivo-san-lorenzo-2.png
+[OK] Sportivo Trinidense              sportivo-trinidense-1.png   sportivo-trinidense-2.png
+
+============================================================
+Liga Colombiana  (20 clubes, 20 com camisa)
+============================================================
+[OK] Alianza FC                       alianza-fc-1.png   alianza-fc-2.png
+[OK] América de Cali                  america-de-cali-1.png   america-de-cali-2.png
+[OK] Atlético Bucaramanga             atletico-bucaramanga-1.png   atletico-bucaramanga-2.png
+[OK] Atlético Nacional                atletico-nacional-1.png   atletico-nacional-2.png
+[OK] Boyacá Chicó FC                  boyaca-chico-fc-1.png   boyaca-chico-fc-2.png
+[OK] Cúcuta Deportivo                 cucuta-deportivo-1.png   cucuta-deportivo-2.png
+[OK] Deportivo Cali                   deportivo-cali-1.png   deportivo-cali-2.png
+[OK] Deportivo Pasto                  deportivo-pasto-1.png   deportivo-pasto-2.png
+[OK] Deportivo Pereira                deportivo-pereira-1.png   deportivo-pereira-2.png
+[OK] Fortaleza CEIF                   fortaleza-ceif-1.png   fortaleza-ceif-2.png
+[OK] Independiente Medellín           independiente-medellin-1.png   independiente-medellin-2.png
+[OK] Independiente Santa Fe           independiente-santa-fe-1.png   independiente-santa-fe-2.png
+[OK] Internacional de Bogotá          internacional-de-bogota-1.png   internacional-de-bogota-2.png
+[OK] Jaguares de Córdoba              jaguares-de-cordoba-1.png   jaguares-de-cordoba-2.png
+[OK] Junior                           junior-1.png   junior-2.png
+[OK] Llaneros FC                      llaneros-fc-1.png   llaneros-fc-2.png
+[OK] Millonarios                      millonarios-1.png   millonarios-2.png
+[OK] Once Caldas                      once-caldas-1.png   once-caldas-2.png
+[OK] Rionegro Águilas                 rionegro-aguilas-1.png   rionegro-aguilas-2.png
+[OK] Tolima                           tolima-1.png   tolima-2.png
+
+============================================================
+Liga Equatoriana  (16 clubes, 16 com camisa)
+============================================================
+[OK] Aucas                            aucas-1.png   aucas-2.png
+[OK] Barcelona SC                     barcelona-sc-1.png   barcelona-sc-2.png
+[OK] Delfín SC                        delfin-sc-1.png   delfin-sc-2.png
+[OK] Deportivo Cuenca                 deportivo-cuenca-1.png   deportivo-cuenca-2.png
+[OK] Emelec                           emelec-1.png   emelec-2.png
+[OK] Guayaquil City                   guayaquil-city-1.png   guayaquil-city-2.png
+[OK] Independiente del Valle          independiente-del-valle-1.png   independiente-del-valle-2.png
+[OK] LDU Quito                        ldu-quito-1.png   ldu-quito-2.png
+[OK] Leones FC                        leones-fc-1.png   leones-fc-2.png
+[OK] Libertad FC                      libertad-fc-1.png   libertad-fc-2.png
+[OK] Macará                           macara-1.png   macara-2.png
+[OK] Manta FC                         manta-fc-1.png   manta-fc-2.png
+[OK] Mushuc Runa                      mushuc-runa-1.png   mushuc-runa-2.png
+[OK] Orense SC                        orense-sc-1.png   orense-sc-2.png
+[OK] Técnico Universitario            tecnico-universitario-1.png   tecnico-universitario-2.png
+[OK] Universidad Católica (EQU)       universidad-catolica-equ-1.png   universidad-catolica-equ-2.png
+
+============================================================
+Liga Venezuelana  (14 clubes, 0 com camisa)
+============================================================
+     Academia Puerto Cabello          academia-puerto-cabello-1.png   academia-puerto-cabello-2.png
+     Anzoátegui FC                    anzoategui-fc-1.png   anzoategui-fc-2.png
+     Carabobo                         carabobo-1.png   carabobo-2.png
+     Caracas FC                       caracas-fc-1.png   caracas-fc-2.png
+     Deportivo La Guaira              deportivo-la-guaira-1.png   deportivo-la-guaira-2.png
+     Deportivo Táchira                deportivo-tachira-1.png   deportivo-tachira-2.png
+     Estudiantes de Mérida            estudiantes-de-merida-1.png   estudiantes-de-merida-2.png
+     Metropolitanos FC                metropolitanos-fc-1.png   metropolitanos-fc-2.png
+     Monagas SC                       monagas-sc-1.png   monagas-sc-2.png
+     Portuguesa FC                    portuguesa-fc-1.png   portuguesa-fc-2.png
+     Rayo Zuliano                     rayo-zuliano-1.png   rayo-zuliano-2.png
+     Trujillanos FC                   trujillanos-fc-1.png   trujillanos-fc-2.png
+     Universidad Central (VEN)        universidad-central-ven-1.png   universidad-central-ven-2.png
+     Zamora FC                        zamora-fc-1.png   zamora-fc-2.png
+
+============================================================
+Liga Chilena  (16 clubes, 16 com camisa)
+============================================================
+[OK] Audax Italiano                   audax-italiano-1.png   audax-italiano-2.png
+[OK] Cobresal                         cobresal-1.png   cobresal-2.png
+[OK] Colo-Colo                        colo-colo-1.png   colo-colo-2.png
+[OK] Coquimbo Unido                   coquimbo-unido-1.png   coquimbo-unido-2.png
+[OK] Deportes Concepción              deportes-concepcion-1.png   deportes-concepcion-2.png
+[OK] Deportes La Serena               deportes-la-serena-1.png   deportes-la-serena-2.png
+[OK] Deportes Limache                 deportes-limache-1.png   deportes-limache-2.png
+[OK] Everton                          everton-1.png   everton-2.png
+[OK] Huachipato                       huachipato-1.png   huachipato-2.png
+[OK] Ñublense                         nublense-1.png   nublense-2.png
+[OK] O'Higgins                        o-higgins-1.png   o-higgins-2.png
+[OK] Palestino                        palestino-1.png   palestino-2.png
+[OK] Unión La Calera                  union-la-calera-1.png   union-la-calera-2.png
+[OK] Universidad Católica             universidad-catolica-1.png   universidad-catolica-2.png
+[OK] Universidad de Chile             universidad-de-chile-1.png   universidad-de-chile-2.png
+[OK] Universidad de Concepción        universidad-de-concepcion-1.png   universidad-de-concepcion-2.png
+
+============================================================
+Liga Peruana  (18 clubes, 0 com camisa)
+============================================================
+     ADT Tarma                        adt-tarma-1.png   adt-tarma-2.png
+     Alianza Atlético                 alianza-atletico-1.png   alianza-atletico-2.png
+     Alianza Lima                     alianza-lima-1.png   alianza-lima-2.png
+     Atlético Grau                    atletico-grau-1.png   atletico-grau-2.png
+     Cienciano                        cienciano-1.png   cienciano-2.png
+     Comerciantes Unidos              comerciantes-unidos-1.png   comerciantes-unidos-2.png
+     Cusco FC                         cusco-fc-1.png   cusco-fc-2.png
+     Deportivo Garcilaso              deportivo-garcilaso-1.png   deportivo-garcilaso-2.png
+     Deportivo Moquegua               deportivo-moquegua-1.png   deportivo-moquegua-2.png
+     FC Cajamarca                     fc-cajamarca-1.png   fc-cajamarca-2.png
+     Juan Pablo II College            juan-pablo-ii-college-1.png   juan-pablo-ii-college-2.png
+     Los Chankas                      los-chankas-1.png   los-chankas-2.png
+     Melgar                           melgar-1.png   melgar-2.png
+     Sport Boys                       sport-boys-1.png   sport-boys-2.png
+     Sport Huancayo                   sport-huancayo-1.png   sport-huancayo-2.png
+     Sporting Cristal                 sporting-cristal-1.png   sporting-cristal-2.png
+     Universitario                    universitario-1.png   universitario-2.png
+     UTC Cajamarca                    utc-cajamarca-1.png   utc-cajamarca-2.png
+
+============================================================
+Premier League  (20 clubes, 20 com camisa)
+============================================================
+[OK] Arsenal                          arsenal-1.png   arsenal-2.png
+[OK] Aston Villa                      aston-villa-1.png   aston-villa-2.png
+[OK] Bournemouth                      bournemouth-1.png   bournemouth-2.png
+[OK] Brentford                        brentford-1.png   brentford-2.png
+[OK] Brighton                         brighton-1.png   brighton-2.png
+[OK] Chelsea                          chelsea-1.png   chelsea-2.png
+[OK] Coventry City                    coventry-city-1.png   coventry-city-2.png
+[OK] Crystal Palace                   crystal-palace-1.png   crystal-palace-2.png
+[OK] Everton (ING)                    everton-ing-1.png   everton-ing-2.png
+[OK] Fulham                           fulham-1.png   fulham-2.png
+[OK] Hull City                        hull-city-1.png   hull-city-2.png
+[OK] Ipswich Town                     ipswich-town-1.png   ipswich-town-2.png
+[OK] Leeds United                     leeds-united-1.png   leeds-united-2.png
+[OK] Liverpool                        liverpool-1.png   liverpool-2.png
+[OK] Manchester City                  manchester-city-1.png   manchester-city-2.png
+[OK] Manchester United                manchester-united-1.png   manchester-united-2.png
+[OK] Newcastle                        newcastle-1.png   newcastle-2.png
+[OK] Nottingham Forest                nottingham-forest-1.png   nottingham-forest-2.png
+[OK] Sunderland                       sunderland-1.png   sunderland-2.png
+[OK] Tottenham Hotspur                tottenham-hotspur-1.png   tottenham-hotspur-2.png
+
+============================================================
+Championship  (3 clubes, 0 com camisa)
+============================================================
+     Middlesbrough                    middlesbrough-1.png   middlesbrough-2.png
+     West Ham United                  west-ham-united-1.png   west-ham-united-2.png
+     Wolverhampton                    wolverhampton-1.png   wolverhampton-2.png
+
+============================================================
+Bundesliga  (18 clubes, 18 com camisa)
+============================================================
+[OK] Augsburg                         augsburg-1.png   augsburg-2.png
+[OK] Bayer Leverkusen                 bayer-leverkusen-1.png   bayer-leverkusen-2.png
+[OK] Bayern de Munique                bayern-de-munique-1.png   bayern-de-munique-2.png
+[OK] Borussia Dortmund                borussia-dortmund-1.png   borussia-dortmund-2.png
+[OK] Borussia Mönchengladbach         borussia-monchengladbach-1.png   borussia-monchengladbach-2.png
+[OK] Colônia                          colonia-1.png   colonia-2.png
+[OK] Eintracht Frankfurt              eintracht-frankfurt-1.png   eintracht-frankfurt-2.png
+[OK] Elversberg                       elversberg-1.png   elversberg-2.png
+[OK] Freiburg                         freiburg-1.png   freiburg-2.png
+[OK] Hamburgo                         hamburgo-1.png   hamburgo-2.png
+[OK] Hoffenheim                       hoffenheim-1.png   hoffenheim-2.png
+[OK] Mainz 05                         mainz-05-1.png   mainz-05-2.png
+[OK] Paderborn                        paderborn-1.png   paderborn-2.png
+[OK] RB Leipzig                       rb-leipzig-1.png   rb-leipzig-2.png
+[OK] Schalke 04                       schalke-04-1.png   schalke-04-2.png
+[OK] Union Berlin                     union-berlin-1.png   union-berlin-2.png
+[OK] VfB Stuttgart                    vfb-stuttgart-1.png   vfb-stuttgart-2.png
+[OK] Werder Bremen                    werder-bremen-1.png   werder-bremen-2.png
+
+============================================================
+Liga Portugal  (18 clubes, 18 com camisa)
+============================================================
+[OK] Académico de Viseu               academico-de-viseu-1.png   academico-de-viseu-2.png
+[OK] Alverca                          alverca-1.png   alverca-2.png
+[OK] Arouca                           arouca-1.png   arouca-2.png
+[OK] Benfica                          benfica-1.png   benfica-2.png
+[OK] Braga                            braga-1.png   braga-2.png
+[OK] Casa Pia                         casa-pia-1.png   casa-pia-2.png
+[OK] Estoril                          estoril-1.png   estoril-2.png
+[OK] Estrela da Amadora               estrela-da-amadora-1.png   estrela-da-amadora-2.png
+[OK] Famalicão                        famalicao-1.png   famalicao-2.png
+[OK] Gil Vicente                      gil-vicente-1.png   gil-vicente-2.png
+[OK] Marítimo                         maritimo-1.png   maritimo-2.png
+[OK] Moreirense                       moreirense-1.png   moreirense-2.png
+[OK] Nacional da Madeira              nacional-da-madeira-1.png   nacional-da-madeira-2.png
+[OK] Porto                            porto-1.png   porto-2.png
+[OK] Rio Ave                          rio-ave-1.png   rio-ave-2.png
+[OK] Santa Clara                      santa-clara-1.png   santa-clara-2.png
+[OK] Sporting                         sporting-1.png   sporting-2.png
+[OK] Vitória de Guimarães             vitoria-de-guimaraes-1.png   vitoria-de-guimaraes-2.png
+
+============================================================
+Ligue 1  (18 clubes, 18 com camisa)
+============================================================
+[OK] Angers                           angers-1.png   angers-2.png
+[OK] Auxerre                          auxerre-1.png   auxerre-2.png
+[OK] Brest                            brest-1.png   brest-2.png
+[OK] Le Havre                         le-havre-1.png   le-havre-2.png
+[OK] Le Mans                          le-mans-1.png   le-mans-2.png
+[OK] Lens                             lens-1.png   lens-2.png
+[OK] Lille                            lille-1.png   lille-2.png
+[OK] Lorient                          lorient-1.png   lorient-2.png
+[OK] Lyon                             lyon-1.png   lyon-2.png
+[OK] Monaco                           monaco-1.png   monaco-2.png
+[OK] Nice                             nice-1.png   nice-2.png
+[OK] Olympique de Marselha            olympique-de-marselha-1.png   olympique-de-marselha-2.png
+[OK] Paris FC                         paris-fc-1.png   paris-fc-2.png
+[OK] Paris Saint-Germain              paris-saint-germain-1.png   paris-saint-germain-2.png
+[OK] Rennes                           rennes-1.png   rennes-2.png
+[OK] Strasbourg                       strasbourg-1.png   strasbourg-2.png
+[OK] Toulouse                         toulouse-1.png   toulouse-2.png
+[OK] Troyes                           troyes-1.png   troyes-2.png
+
+============================================================
+La Liga  (20 clubes, 20 com camisa)
+============================================================
+[OK] Alavés                           alaves-1.png   alaves-2.png
+[OK] Athletic Bilbao                  athletic-bilbao-1.png   athletic-bilbao-2.png
+[OK] Atlético de Madrid               atletico-de-madrid-1.png   atletico-de-madrid-2.png
+[OK] Barcelona                        barcelona-1.png   barcelona-2.png
+[OK] Celta de Vigo                    celta-de-vigo-1.png   celta-de-vigo-2.png
+[OK] Deportivo La Coruña              deportivo-la-coruna-1.png   deportivo-la-coruna-2.png
+[OK] Elche                            elche-1.png   elche-2.png
+[OK] Espanyol                         espanyol-1.png   espanyol-2.png
+[OK] Getafe                           getafe-1.png   getafe-2.png
+[OK] Levante                          levante-1.png   levante-2.png
+[OK] Málaga                           malaga-1.png   malaga-2.png
+[OK] Osasuna                          osasuna-1.png   osasuna-2.png
+[OK] Racing Santander                 racing-santander-1.png   racing-santander-2.png
+[OK] Rayo Vallecano                   rayo-vallecano-1.png   rayo-vallecano-2.png
+[OK] Real Betis                       real-betis-1.png   real-betis-2.png
+[OK] Real Madrid                      real-madrid-1.png   real-madrid-2.png
+[OK] Real Sociedad                    real-sociedad-1.png   real-sociedad-2.png
+[OK] Sevilla                          sevilla-1.png   sevilla-2.png
+[OK] Valencia                         valencia-1.png   valencia-2.png
+[OK] Villarreal                       villarreal-1.png   villarreal-2.png
+
+============================================================
+Segunda División  (3 clubes, 0 com camisa)
+============================================================
+     Almería                          almeria-1.png   almeria-2.png
+     Girona                           girona-1.png   girona-2.png
+     Mallorca                         mallorca-1.png   mallorca-2.png
+
+============================================================
+Série A Italiana  (20 clubes, 20 com camisa)
+============================================================
+[OK] Atalanta                         atalanta-1.png   atalanta-2.png
+[OK] Bologna                          bologna-1.png   bologna-2.png
+[OK] Cagliari                         cagliari-1.png   cagliari-2.png
+[OK] Como                             como-1.png   como-2.png
+[OK] Fiorentina                       fiorentina-1.png   fiorentina-2.png
+[OK] Frosinone                        frosinone-1.png   frosinone-2.png
+[OK] Genoa                            genoa-1.png   genoa-2.png
+[OK] Inter de Milão                   inter-de-milao-1.png   inter-de-milao-2.png
+[OK] Juventus (ITA)                   juventus-ita-1.png   juventus-ita-2.png
+[OK] Lazio                            lazio-1.png   lazio-2.png
+[OK] Lecce                            lecce-1.png   lecce-2.png
+[OK] Milan                            milan-1.png   milan-2.png
+[OK] Monza                            monza-1.png   monza-2.png
+[OK] Napoli                           napoli-1.png   napoli-2.png
+[OK] Parma                            parma-1.png   parma-2.png
+[OK] Roma                             roma-1.png   roma-2.png
+[OK] Sassuolo                         sassuolo-1.png   sassuolo-2.png
+[OK] Torino                           torino-1.png   torino-2.png
+[OK] Udinese                          udinese-1.png   udinese-2.png
+[OK] Venezia                          venezia-1.png   venezia-2.png
+
+============================================================
+Süper Lig  (18 clubes, 18 com camisa)
+============================================================
+[OK] Alanyaspor                       alanyaspor-1.png   alanyaspor-2.png
+[OK] Amed SK                          amed-sk-1.png   amed-sk-2.png
+[OK] Başakşehir                       basaksehir-1.png   basaksehir-2.png
+[OK] Beşiktaş                         besiktas-1.png   besiktas-2.png
+[OK] Çaykur Rizespor                  caykur-rizespor-1.png   caykur-rizespor-2.png
+[OK] Çorum FK                         corum-fk-1.png   corum-fk-2.png
+[OK] Erzurumspor                      erzurumspor-1.png   erzurumspor-2.png
+[OK] Eyüpspor                         eyupspor-1.png   eyupspor-2.png
+[OK] Fenerbahçe                       fenerbahce-1.png   fenerbahce-2.png
+[OK] Galatasaray                      galatasaray-1.png   galatasaray-2.png
+[OK] Gaziantep FK                     gaziantep-fk-1.png   gaziantep-fk-2.png
+[OK] Gençlerbirliği                   genclerbirligi-1.png   genclerbirligi-2.png
+[OK] Göztepe                          goztepe-1.png   goztepe-2.png
+[OK] Kasımpaşa                        kasimpasa-1.png   kasimpasa-2.png
+[OK] Kocaelispor                      kocaelispor-1.png   kocaelispor-2.png
+[OK] Konyaspor                        konyaspor-1.png   konyaspor-2.png
+[OK] Samsunspor                       samsunspor-1.png   samsunspor-2.png
+[OK] Trabzonspor                      trabzonspor-1.png   trabzonspor-2.png
+
+============================================================
+Eredivisie  (18 clubes, 18 com camisa)
+============================================================
+[OK] ADO Den Haag                     ado-den-haag-1.png   ado-den-haag-2.png
+[OK] Ajax                             ajax-1.png   ajax-2.png
+[OK] AZ Alkmaar                       az-alkmaar-1.png   az-alkmaar-2.png
+[OK] Cambuur                          cambuur-1.png   cambuur-2.png
+[OK] Excelsior                        excelsior-1.png   excelsior-2.png
+[OK] Feyenoord                        feyenoord-1.png   feyenoord-2.png
+[OK] Fortuna Sittard                  fortuna-sittard-1.png   fortuna-sittard-2.png
+[OK] Go Ahead Eagles                  go-ahead-eagles-1.png   go-ahead-eagles-2.png
+[OK] Groningen                        groningen-1.png   groningen-2.png
+[OK] Heerenveen                       heerenveen-1.png   heerenveen-2.png
+[OK] NEC Nijmegen                     nec-nijmegen-1.png   nec-nijmegen-2.png
+[OK] PEC Zwolle                       pec-zwolle-1.png   pec-zwolle-2.png
+[OK] PSV                              psv-1.png   psv-2.png
+[OK] Sparta Rotterdam                 sparta-rotterdam-1.png   sparta-rotterdam-2.png
+[OK] Telstar                          telstar-1.png   telstar-2.png
+[OK] Twente                           twente-1.png   twente-2.png
+[OK] Utrecht                          utrecht-1.png   utrecht-2.png
+[OK] Willem II                        willem-ii-1.png   willem-ii-2.png
+
+============================================================
+Liga Saudita  (18 clubes, 15 com camisa)
+============================================================
+     Abha                             abha-1.png   abha-2.png
+[OK] Al-Ahli                          al-ahli-1.png   al-ahli-2.png
+     Al-Diriyah                       al-diriyah-1.png   al-diriyah-2.png
+[OK] Al-Ettifaq                       al-ettifaq-1.png   al-ettifaq-2.png
+     Al-Faisaly                       al-faisaly-1.png   al-faisaly-2.png
+[OK] Al-Fateh                         al-fateh-1.png   al-fateh-2.png
+[OK] Al-Fayha                         al-fayha-1.png   al-fayha-2.png
+[OK] Al-Hazem                         al-hazem-1.png   al-hazem-2.png
+[OK] Al-Hilal                         al-hilal-1.png   al-hilal-2.png
+[OK] Al-Ittihad                       al-ittihad-1.png   al-ittihad-2.png
+[OK] Al-Khaleej                       al-khaleej-1.png   al-khaleej-2.png
+[OK] Al-Kholood                       al-kholood-1.png   al-kholood-2.png
+[OK] Al-Nassr                         al-nassr-1.png   al-nassr-2.png
+[OK] Al-Qadsiah                       al-qadsiah-1.png   al-qadsiah-2.png
+[OK] Al-Riyadh                        al-riyadh-1.png   al-riyadh-2.png
+[OK] Al-Shabab                        al-shabab-1.png   al-shabab-2.png
+[OK] Al-Taawoun                       al-taawoun-1.png   al-taawoun-2.png
+[OK] NEOM                             neom-1.png   neom-2.png
+
+============================================================
+Liga dos Emirados  (14 clubes, 0 com camisa)
+============================================================
+     Ajman                            ajman-1.png   ajman-2.png
+     Al-Ain                           al-ain-1.png   al-ain-2.png
+     Al-Dhafra                        al-dhafra-1.png   al-dhafra-2.png
+     Al-Jazira                        al-jazira-1.png   al-jazira-2.png
+     Al-Nasr (UAE)                    al-nasr-uae-1.png   al-nasr-uae-2.png
+     Al-Wahda                         al-wahda-1.png   al-wahda-2.png
+     Al-Wasl                          al-wasl-1.png   al-wasl-2.png
+     Baniyas                          baniyas-1.png   baniyas-2.png
+     Hatta                            hatta-1.png   hatta-2.png
+     Kalba                            kalba-1.png   kalba-2.png
+     Khor Fakkan                      khor-fakkan-1.png   khor-fakkan-2.png
+     Shabab Al-Ahli                   shabab-al-ahli-1.png   shabab-al-ahli-2.png
+     Sharjah                          sharjah-1.png   sharjah-2.png
+     United (UAE)                     united-uae-1.png   united-uae-2.png
+
+============================================================
+Liga do Qatar  (12 clubes, 10 com camisa)
+============================================================
+[OK] Al-Ahli (QAT)                    al-ahli-qat-1.png   al-ahli-qat-2.png
+[OK] Al-Arabi                         al-arabi-1.png   al-arabi-2.png
+[OK] Al-Duhail                        al-duhail-1.png   al-duhail-2.png
+[OK] Al-Gharafa                       al-gharafa-1.png   al-gharafa-2.png
+[OK] Al-Rayyan                        al-rayyan-1.png   al-rayyan-2.png
+[OK] Al-Sadd                          al-sadd-1.png   al-sadd-2.png
+     Al-Sailiya                       al-sailiya-1.png   al-sailiya-2.png
+[OK] Al-Shahania                      al-shahania-1.png   al-shahania-2.png
+[OK] Al-Shamal                        al-shamal-1.png   al-shamal-2.png
+[OK] Al-Wakrah                        al-wakrah-1.png   al-wakrah-2.png
+     Lusail                           lusail-1.png   lusail-2.png
+[OK] Qatar SC                         qatar-sc-1.png   qatar-sc-2.png
+
+============================================================
+Liga Egípcia  (20 clubes, 0 com camisa)
+============================================================
+     Abo Qir Fertilizers              abo-qir-fertilizers-1.png   abo-qir-fertilizers-2.png
+     Al Ahly                          al-ahly-1.png   al-ahly-2.png
+     Bank El Ahly                     bank-el-ahly-1.png   bank-el-ahly-2.png
+     Ceramica Cleopatra               ceramica-cleopatra-1.png   ceramica-cleopatra-2.png
+     El Gouna                         el-gouna-1.png   el-gouna-2.png
+     El Masry                         el-masry-1.png   el-masry-2.png
+     El Mokawloon                     el-mokawloon-1.png   el-mokawloon-2.png
+     ENPPI                            enppi-1.png   enppi-2.png
+     Ghazl El Mahalla                 ghazl-el-mahalla-1.png   ghazl-el-mahalla-2.png
+     Ittihad Alexandria               ittihad-alexandria-1.png   ittihad-alexandria-2.png
+     Modern Sport                     modern-sport-1.png   modern-sport-2.png
+     Petrojet                         petrojet-1.png   petrojet-2.png
+     Petrol Asyut                     petrol-asyut-1.png   petrol-asyut-2.png
+     Pyramids                         pyramids-1.png   pyramids-2.png
+     Qanah                            qanah-1.png   qanah-2.png
+     Smouha                           smouha-1.png   smouha-2.png
+     Talaea El Geish                  talaea-el-geish-1.png   talaea-el-geish-2.png
+     Wadi Degla                       wadi-degla-1.png   wadi-degla-2.png
+     Zamalek                          zamalek-1.png   zamalek-2.png
+     ZED                              zed-1.png   zed-2.png
+
+============================================================
+Botola Pro  (16 clubes, 0 com camisa)
+============================================================
+     Amal Tiznit                      amal-tiznit-1.png   amal-tiznit-2.png
+     AS FAR                           as-far-1.png   as-far-2.png
+     COD Meknès                       cod-meknes-1.png   cod-meknes-2.png
+     Difaâ El Jadida                  difaa-el-jadida-1.png   difaa-el-jadida-2.png
+     FUS Rabat                        fus-rabat-1.png   fus-rabat-2.png
+     Hassania Agadir                  hassania-agadir-1.png   hassania-agadir-2.png
+     Ittihad Tanger                   ittihad-tanger-1.png   ittihad-tanger-2.png
+     KACM Marrakech                   kacm-marrakech-1.png   kacm-marrakech-2.png
+     MAS Fès                          mas-fes-1.png   mas-fes-2.png
+     Moghreb Tétouan                  moghreb-tetouan-1.png   moghreb-tetouan-2.png
+     Raja Casablanca                  raja-casablanca-1.png   raja-casablanca-2.png
+     Renaissance Berkane              renaissance-berkane-1.png   renaissance-berkane-2.png
+     Renaissance Zemamra              renaissance-zemamra-1.png   renaissance-zemamra-2.png
+     Union Touarga                    union-touarga-1.png   union-touarga-2.png
+     Widad Témara                     widad-temara-1.png   widad-temara-2.png
+     Wydad Casablanca                 wydad-casablanca-1.png   wydad-casablanca-2.png
+
+============================================================
+Betway Premiership  (16 clubes, 14 com camisa)
+============================================================
+[OK] AmaZulu                          amazulu-1.png   amazulu-2.png
+[OK] Chippa United                    chippa-united-1.png   chippa-united-2.png
+[OK] Durban City                      durban-city-1.png   durban-city-2.png
+[OK] Golden Arrows                    golden-arrows-1.png   golden-arrows-2.png
+[OK] Kaizer Chiefs                    kaizer-chiefs-1.png   kaizer-chiefs-2.png
+     Kruger United                    kruger-united-1.png   kruger-united-2.png
+[OK] Mamelodi Sundowns                mamelodi-sundowns-1.png   mamelodi-sundowns-2.png
+[OK] Marumo Gallants                  marumo-gallants-1.png   marumo-gallants-2.png
+     Milford                          milford-1.png   milford-2.png
+[OK] Orlando Pirates                  orlando-pirates-1.png   orlando-pirates-2.png
+[OK] Polokwane City                   polokwane-city-1.png   polokwane-city-2.png
+[OK] Richards Bay                     richards-bay-1.png   richards-bay-2.png
+[OK] Sekhukhune United                sekhukhune-united-1.png   sekhukhune-united-2.png
+[OK] Siwelele                         siwelele-1.png   siwelele-2.png
+[OK] Stellenbosch                     stellenbosch-1.png   stellenbosch-2.png
+[OK] TS Galaxy                        ts-galaxy-1.png   ts-galaxy-2.png
+
+============================================================
+Liga Tunisiana  (16 clubes, 0 com camisa)
+============================================================
+     AS Marsa                         as-marsa-1.png   as-marsa-2.png
+     CA Bizertin                      ca-bizertin-1.png   ca-bizertin-2.png
+     Club Africain                    club-africain-1.png   club-africain-2.png
+     CS Hammam-Lif                    cs-hammam-lif-1.png   cs-hammam-lif-2.png
+     CS Sfaxien                       cs-sfaxien-1.png   cs-sfaxien-2.png
+     ES Hammam-Sousse                 es-hammam-sousse-1.png   es-hammam-sousse-2.png
+     ES Métlaoui                      es-metlaoui-1.png   es-metlaoui-2.png
+     ES Zarzis                        es-zarzis-1.png   es-zarzis-2.png
+     Espérance de Tunis               esperance-de-tunis-1.png   esperance-de-tunis-2.png
+     Étoile du Sahel                  etoile-du-sahel-1.png   etoile-du-sahel-2.png
+     JS Omrane                        js-omrane-1.png   js-omrane-2.png
+     Olympique Béja                   olympique-beja-1.png   olympique-beja-2.png
+     PS Sakiet Eddaïer                ps-sakiet-eddaier-1.png   ps-sakiet-eddaier-2.png
+     Stade Tunisien                   stade-tunisien-1.png   stade-tunisien-2.png
+     US Ben Guerdane                  us-ben-guerdane-1.png   us-ben-guerdane-2.png
+     US Monastir                      us-monastir-1.png   us-monastir-2.png
+
+============================================================
+Premiership Escocesa  (12 clubes, 12 com camisa)
+============================================================
+[OK] Aberdeen                         aberdeen-1.png   aberdeen-2.png
+[OK] Celtic                           celtic-1.png   celtic-2.png
+[OK] Dundee                           dundee-1.png   dundee-2.png
+[OK] Dundee United                    dundee-united-1.png   dundee-united-2.png
+[OK] Falkirk                          falkirk-1.png   falkirk-2.png
+[OK] Heart of Midlothian              heart-of-midlothian-1.png   heart-of-midlothian-2.png
+[OK] Hibernian                        hibernian-1.png   hibernian-2.png
+[OK] Kilmarnock                       kilmarnock-1.png   kilmarnock-2.png
+[OK] Motherwell                       motherwell-1.png   motherwell-2.png
+[OK] Rangers                          rangers-1.png   rangers-2.png
+[OK] St. Johnstone                    st-johnstone-1.png   st-johnstone-2.png
+[OK] St. Mirren                       st-mirren-1.png   st-mirren-2.png
+
+============================================================
+Jupiler Pro League  (18 clubes, 18 com camisa)
+============================================================
+[OK] Cercle Brügge                    cercle-brugge-1.png   cercle-brugge-2.png
+[OK] Club Brugge                      club-brugge-1.png   club-brugge-2.png
+[OK] KAA Gent                         kaa-gent-1.png   kaa-gent-2.png
+[OK] KRC Genk                         krc-genk-1.png   krc-genk-2.png
+[OK] KV Kortrijk                      kv-kortrijk-1.png   kv-kortrijk-2.png
+[OK] KV Mechelen                      kv-mechelen-1.png   kv-mechelen-2.png
+[OK] KVC Westerlo                     kvc-westerlo-1.png   kvc-westerlo-2.png
+[OK] Lommel SK                        lommel-sk-1.png   lommel-sk-2.png
+[OK] Oud-Heverlee Leuven              oud-heverlee-leuven-1.png   oud-heverlee-leuven-2.png
+[OK] R Charleroi SC                   r-charleroi-sc-1.png   r-charleroi-sc-2.png
+[OK] RAAL La Louvière                 raal-la-louviere-1.png   raal-la-louviere-2.png
+[OK] Royal Antuérpia FC               royal-antuerpia-fc-1.png   royal-antuerpia-fc-2.png
+[OK] RSC Anderlecht                   rsc-anderlecht-1.png   rsc-anderlecht-2.png
+[OK] SK Beveren                       sk-beveren-1.png   sk-beveren-2.png
+[OK] Standard de Liège                standard-de-liege-1.png   standard-de-liege-2.png
+[OK] Union Saint-Gilloise             union-saint-gilloise-1.png   union-saint-gilloise-2.png
+[OK] VV St.Truiden                    vv-st-truiden-1.png   vv-st-truiden-2.png
+[OK] Zulte Waregem                    zulte-waregem-1.png   zulte-waregem-2.png
+
+============================================================
+Super League Grega  (14 clubes, 14 com camisa)
+============================================================
+[OK] AEK Atenas                       aek-atenas-1.png   aek-atenas-2.png
+[OK] Aris Thessaloniki                aris-thessaloniki-1.png   aris-thessaloniki-2.png
+[OK] Asteras Aktor                    asteras-aktor-1.png   asteras-aktor-2.png
+[OK] Atromitos Atenas                 atromitos-atenas-1.png   atromitos-atenas-2.png
+[OK] Iraklis Salonica                 iraklis-salonica-1.png   iraklis-salonica-2.png
+[OK] Kalamata FC                      kalamata-fc-1.png   kalamata-fc-2.png
+[OK] Kifisia FC                       kifisia-fc-1.png   kifisia-fc-2.png
+[OK] Levadiakos                       levadiakos-1.png   levadiakos-2.png
+[OK] OFI Creta                        ofi-creta-1.png   ofi-creta-2.png
+[OK] Olympiacos Pireu                 olympiacos-pireu-1.png   olympiacos-pireu-2.png
+[OK] Panathinaikos                    panathinaikos-1.png   panathinaikos-2.png
+[OK] Panetolikos                      panetolikos-1.png   panetolikos-2.png
+[OK] PAOK Thessaloniki                paok-thessaloniki-1.png   paok-thessaloniki-2.png
+[OK] Volos FC                         volos-fc-1.png   volos-fc-2.png
+
+============================================================
+Premier League Ucraniana  (16 clubes, 16 com camisa)
+============================================================
+[OK] Bukovina Chernivtsi              bukovina-chernivtsi-1.png   bukovina-chernivtsi-2.png
+[OK] Chornomorets Odesa               chornomorets-odesa-1.png   chornomorets-odesa-2.png
+[OK] Dinamo de Kiev                   dinamo-de-kiev-1.png   dinamo-de-kiev-2.png
+[OK] Epitsentr Kamyanets              epitsentr-kamyanets-1.png   epitsentr-kamyanets-2.png
+[OK] FC Kharkiv                       fc-kharkiv-1.png   fc-kharkiv-2.png
+[OK] FC Kudrivka                      fc-kudrivka-1.png   fc-kudrivka-2.png
+[OK] Karpaty Lviv                     karpaty-lviv-1.png   karpaty-lviv-2.png
+[OK] Kolos Kovalivka                  kolos-kovalivka-1.png   kolos-kovalivka-2.png
+[OK] Kryvbas Kryvyi Rig               kryvbas-kryvyi-rig-1.png   kryvbas-kryvyi-rig-2.png
+[OK] Livyi Bereg Kyiv                 livyi-bereg-kyiv-1.png   livyi-bereg-kyiv-2.png
+[OK] LNZ Cherkasy                     lnz-cherkasy-1.png   lnz-cherkasy-2.png
+[OK] NK Veres Rivne                   nk-veres-rivne-1.png   nk-veres-rivne-2.png
+[OK] Obolon Kyiv                      obolon-kyiv-1.png   obolon-kyiv-2.png
+[OK] Polissya Zhytomyr                polissya-zhytomyr-1.png   polissya-zhytomyr-2.png
+[OK] Shakhtar Donetsk                 shakhtar-donetsk-1.png   shakhtar-donetsk-2.png
+[OK] Zorya Lugansk                    zorya-lugansk-1.png   zorya-lugansk-2.png
+
+============================================================
+Chance Liga  (16 clubes, 14 com camisa)
+============================================================
+     Artis Brno                       artis-brno-1.png   artis-brno-2.png
+[OK] Baník Ostrava                    banik-ostrava-1.png   banik-ostrava-2.png
+[OK] Bohemians 1905                   bohemians-1905-1.png   bohemians-1905-2.png
+[OK] Hradec Králové                   hradec-kralove-1.png   hradec-kralove-2.png
+[OK] Jablonec                         jablonec-1.png   jablonec-2.png
+[OK] Mladá Boleslav                   mlada-boleslav-1.png   mlada-boleslav-2.png
+[OK] Pardubice                        pardubice-1.png   pardubice-2.png
+[OK] Sigma Olomouc                    sigma-olomouc-1.png   sigma-olomouc-2.png
+[OK] Slavia Praga                     slavia-praga-1.png   slavia-praga-2.png
+[OK] Slovácko                         slovacko-1.png   slovacko-2.png
+[OK] Slovan Liberec                   slovan-liberec-1.png   slovan-liberec-2.png
+[OK] Sparta Praga                     sparta-praga-1.png   sparta-praga-2.png
+[OK] Teplice                          teplice-1.png   teplice-2.png
+[OK] Viktoria Plzen                   viktoria-plzen-1.png   viktoria-plzen-2.png
+     Zbrojovka Brno                   zbrojovka-brno-1.png   zbrojovka-brno-2.png
+[OK] Zlín                             zlin-1.png   zlin-2.png
+
+============================================================
+Eliteserien  (16 clubes, 16 com camisa)
+============================================================
+[OK] Aalesund                         aalesund-1.png   aalesund-2.png
+[OK] Bodø/Glimt                       bodo-glimt-1.png   bodo-glimt-2.png
+[OK] Brann                            brann-1.png   brann-2.png
+[OK] Fredrikstad                      fredrikstad-1.png   fredrikstad-2.png
+[OK] HamKam                           hamkam-1.png   hamkam-2.png
+[OK] IK Start                         ik-start-1.png   ik-start-2.png
+[OK] KFUM Oslo                        kfum-oslo-1.png   kfum-oslo-2.png
+[OK] Kristiansund                     kristiansund-1.png   kristiansund-2.png
+[OK] Lillestrøm                       lillestrom-1.png   lillestrom-2.png
+[OK] Molde                            molde-1.png   molde-2.png
+[OK] Rosenborg                        rosenborg-1.png   rosenborg-2.png
+[OK] Sandefjord                       sandefjord-1.png   sandefjord-2.png
+[OK] Sarpsborg 08                     sarpsborg-08-1.png   sarpsborg-08-2.png
+[OK] Tromsø                           tromso-1.png   tromso-2.png
+[OK] Vålerenga                        valerenga-1.png   valerenga-2.png
+[OK] Viking                           viking-1.png   viking-2.png
+
+============================================================
+J1 League  (20 clubes, 20 com camisa)
+============================================================
+[OK] Avispa Fukuoka                   avispa-fukuoka-1.png   avispa-fukuoka-2.png
+[OK] Cerezo Osaka                     cerezo-osaka-1.png   cerezo-osaka-2.png
+[OK] Fagiano Okayama                  fagiano-okayama-1.png   fagiano-okayama-2.png
+[OK] FC Tokyo                         fc-tokyo-1.png   fc-tokyo-2.png
+[OK] Gamba Osaka                      gamba-osaka-1.png   gamba-osaka-2.png
+[OK] JEF United Chiba                 jef-united-chiba-1.png   jef-united-chiba-2.png
+[OK] Kashima Antlers                  kashima-antlers-1.png   kashima-antlers-2.png
+[OK] Kashiwa Reysol                   kashiwa-reysol-1.png   kashiwa-reysol-2.png
+[OK] Kawasaki Frontale                kawasaki-frontale-1.png   kawasaki-frontale-2.png
+[OK] Kyoto Sanga                      kyoto-sanga-1.png   kyoto-sanga-2.png
+[OK] Machida Zelvia                   machida-zelvia-1.png   machida-zelvia-2.png
+[OK] Mito HollyHock                   mito-hollyhock-1.png   mito-hollyhock-2.png
+[OK] Nagoya Grampus                   nagoya-grampus-1.png   nagoya-grampus-2.png
+[OK] Sanfrecce Hiroshima              sanfrecce-hiroshima-1.png   sanfrecce-hiroshima-2.png
+[OK] Shimizu S-Pulse                  shimizu-s-pulse-1.png   shimizu-s-pulse-2.png
+[OK] Tokyo Verdy                      tokyo-verdy-1.png   tokyo-verdy-2.png
+[OK] Urawa Red Diamonds               urawa-red-diamonds-1.png   urawa-red-diamonds-2.png
+[OK] V-Varen Nagasaki                 v-varen-nagasaki-1.png   v-varen-nagasaki-2.png
+[OK] Vissel Kobe                      vissel-kobe-1.png   vissel-kobe-2.png
+[OK] Yokohama F. Marinos              yokohama-f-marinos-1.png   yokohama-f-marinos-2.png
+
+============================================================
+K League 1  (12 clubes, 12 com camisa)
+============================================================
+[OK] Bucheon FC 1995                  bucheon-fc-1995-1.png   bucheon-fc-1995-2.png
+[OK] Daejeon Hana Citizen             daejeon-hana-citizen-1.png   daejeon-hana-citizen-2.png
+[OK] FC Anyang                        fc-anyang-1.png   fc-anyang-2.png
+[OK] FC Seoul                         fc-seoul-1.png   fc-seoul-2.png
+[OK] Gangwon FC                       gangwon-fc-1.png   gangwon-fc-2.png
+[OK] Gimcheon Sangmu                  gimcheon-sangmu-1.png   gimcheon-sangmu-2.png
+[OK] Gwangju FC                       gwangju-fc-1.png   gwangju-fc-2.png
+[OK] Incheon United                   incheon-united-1.png   incheon-united-2.png
+[OK] Jeju SK                          jeju-sk-1.png   jeju-sk-2.png
+[OK] Jeonbuk Hyundai Motors           jeonbuk-hyundai-motors-1.png   jeonbuk-hyundai-motors-2.png
+[OK] Pohang Steelers                  pohang-steelers-1.png   pohang-steelers-2.png
+[OK] Ulsan HD FC                      ulsan-hd-fc-1.png   ulsan-hd-fc-2.png
+
+============================================================
+Liga MX  (18 clubes, 17 com camisa)
+============================================================
+[OK] Atlas Guadalajara                atlas-guadalajara-1.png   atlas-guadalajara-2.png
+[OK] Atlético de San Luis             atletico-de-san-luis-1.png   atletico-de-san-luis-2.png
+[OK] CD Cruz Azul                     cd-cruz-azul-1.png   cd-cruz-azul-2.png
+[OK] CF América                       cf-america-1.png   cf-america-2.png
+     CF Atlante                       cf-atlante-1.png   cf-atlante-2.png
+[OK] CF Monterrey                     cf-monterrey-1.png   cf-monterrey-2.png
+[OK] CF Pachuca                       cf-pachuca-1.png   cf-pachuca-2.png
+[OK] Club León                        club-leon-1.png   club-leon-2.png
+[OK] Club Necaxa                      club-necaxa-1.png   club-necaxa-2.png
+[OK] Club Tijuana                     club-tijuana-1.png   club-tijuana-2.png
+[OK] Deportivo Guadalajara            deportivo-guadalajara-1.png   deportivo-guadalajara-2.png
+[OK] Deportivo Toluca                 deportivo-toluca-1.png   deportivo-toluca-2.png
+[OK] FC Juárez                        fc-juarez-1.png   fc-juarez-2.png
+[OK] Puebla FC                        puebla-fc-1.png   puebla-fc-2.png
+[OK] Querétaro FC                     queretaro-fc-1.png   queretaro-fc-2.png
+[OK] Santos Laguna                    santos-laguna-1.png   santos-laguna-2.png
+[OK] Tigres UANL                      tigres-uanl-1.png   tigres-uanl-2.png
+[OK] UNAM Pumas                       unam-pumas-1.png   unam-pumas-2.png
+
+============================================================
+MLS  (30 clubes, 0 com camisa)
+============================================================
+     Atlanta United FC                atlanta-united-fc-1.png   atlanta-united-fc-2.png
+     Austin FC                        austin-fc-1.png   austin-fc-2.png
+     CF Montréal                      cf-montreal-1.png   cf-montreal-2.png
+     Charlotte FC                     charlotte-fc-1.png   charlotte-fc-2.png
+     Chicago Fire FC                  chicago-fire-fc-1.png   chicago-fire-fc-2.png
+     Colorado Rapids                  colorado-rapids-1.png   colorado-rapids-2.png
+     Columbus Crew                    columbus-crew-1.png   columbus-crew-2.png
+     D.C. United                      d-c-united-1.png   d-c-united-2.png
+     FC Cincinnati                    fc-cincinnati-1.png   fc-cincinnati-2.png
+     FC Dallas                        fc-dallas-1.png   fc-dallas-2.png
+     Houston Dynamo FC                houston-dynamo-fc-1.png   houston-dynamo-fc-2.png
+     Inter Miami CF                   inter-miami-cf-1.png   inter-miami-cf-2.png
+     Los Angeles FC                   los-angeles-fc-1.png   los-angeles-fc-2.png
+     Los Angeles Galaxy               los-angeles-galaxy-1.png   los-angeles-galaxy-2.png
+     Minnesota United FC              minnesota-united-fc-1.png   minnesota-united-fc-2.png
+     Nashville SC                     nashville-sc-1.png   nashville-sc-2.png
+     New England Revolution           new-england-revolution-1.png   new-england-revolution-2.png
+     New York City FC                 new-york-city-fc-1.png   new-york-city-fc-2.png
+     Orlando City SC                  orlando-city-sc-1.png   orlando-city-sc-2.png
+     Philadelphia Union               philadelphia-union-1.png   philadelphia-union-2.png
+     Portland Timbers                 portland-timbers-1.png   portland-timbers-2.png
+     Real Salt Lake City              real-salt-lake-city-1.png   real-salt-lake-city-2.png
+     Red Bull New York                red-bull-new-york-1.png   red-bull-new-york-2.png
+     San Diego FC                     san-diego-fc-1.png   san-diego-fc-2.png
+     San Jose Earthquakes             san-jose-earthquakes-1.png   san-jose-earthquakes-2.png
+     Seattle Sounders FC              seattle-sounders-fc-1.png   seattle-sounders-fc-2.png
+     Sporting Kansas City             sporting-kansas-city-1.png   sporting-kansas-city-2.png
+     St. Louis CITY SC                st-louis-city-sc-1.png   st-louis-city-sc-2.png
+     Toronto FC                       toronto-fc-1.png   toronto-fc-2.png
+     Vancouver Whitecaps FC           vancouver-whitecaps-fc-1.png   vancouver-whitecaps-fc-2.png
+
+============================================================
+Thai League 1  (16 clubes, 0 com camisa)
+============================================================
+     Ayutthaya United                 ayutthaya-united-1.png   ayutthaya-united-2.png
+     BG Pathum United                 bg-pathum-united-1.png   bg-pathum-united-2.png
+     Buriram United                   buriram-united-1.png   buriram-united-2.png
+     Chonburi FC                      chonburi-fc-1.png   chonburi-fc-2.png
+     Lamphun Warriors                 lamphun-warriors-1.png   lamphun-warriors-2.png
+     Pattani FC                       pattani-fc-1.png   pattani-fc-2.png
+     Port FC                          port-fc-1.png   port-fc-2.png
+     PT Prachuap FC                   pt-prachuap-fc-1.png   pt-prachuap-fc-2.png
+     Rasisalai United                 rasisalai-united-1.png   rasisalai-united-2.png
+     Ratchaburi FC                    ratchaburi-fc-1.png   ratchaburi-fc-2.png
+     Rayong FC                        rayong-fc-1.png   rayong-fc-2.png
+     Singha Chiangrai United          singha-chiangrai-united-1.png   singha-chiangrai-united-2.png
+     Sisaket United                   sisaket-united-1.png   sisaket-united-2.png
+     Sukhothai FC                     sukhothai-fc-1.png   sukhothai-fc-2.png
+     True Bangkok United              true-bangkok-united-1.png   true-bangkok-united-2.png
+     Uthai Thani FC                   uthai-thani-fc-1.png   uthai-thani-fc-2.png
+
+============================================================
+Liga da Costa Rica  (10 clubes, 0 com camisa)
+============================================================
+     AD San Carlos                    ad-san-carlos-1.png   ad-san-carlos-2.png
+     CS Cartaginés                    cs-cartagines-1.png   cs-cartagines-2.png
+     CS Herediano                     cs-herediano-1.png   cs-herediano-2.png
+     Deportivo Saprissa               deportivo-saprissa-1.png   deportivo-saprissa-2.png
+     Escorpiones de Belén             escorpiones-de-belen-1.png   escorpiones-de-belen-2.png
+     Inter San Carlos                 inter-san-carlos-1.png   inter-san-carlos-2.png
+     LD Alajuelense                   ld-alajuelense-1.png   ld-alajuelense-2.png
+     Municipal Pérez Zeledon          municipal-perez-zeledon-1.png   municipal-perez-zeledon-2.png
+     Puntarenas FC                    puntarenas-fc-1.png   puntarenas-fc-2.png
+     Sporting FC                      sporting-fc-1.png   sporting-fc-2.png
+
+============================================================
+Liga de Honduras  (12 clubes, 0 com camisa)
+============================================================
+     CD Choloma                       cd-choloma-1.png   cd-choloma-2.png
+     CD Estrella Roja de Araulí       cd-estrella-roja-de-arauli-1.png   cd-estrella-roja-de-arauli-2.png
+     CD Marathón                      cd-marathon-1.png   cd-marathon-2.png
+     CD Motagua Tegucigalpa           cd-motagua-tegucigalpa-1.png   cd-motagua-tegucigalpa-2.png
+     CD Olimpia                       cd-olimpia-1.png   cd-olimpia-2.png
+     Club Atlético Independiente      club-atletico-independiente-1.png   club-atletico-independiente-2.png
+     Génesis / Policía Nacional FC    genesis-policia-nacional-fc-1.png   genesis-policia-nacional-fc-2.png
+     Juticalpa FC                     juticalpa-fc-1.png   juticalpa-fc-2.png
+     Lobos de la UPNFM                lobos-de-la-upnfm-1.png   lobos-de-la-upnfm-2.png
+     Olancho FC                       olancho-fc-1.png   olancho-fc-2.png
+     Platense FC                      platense-fc-1.png   platense-fc-2.png
+     Real CD España                   real-cd-espana-1.png   real-cd-espana-2.png
