@@ -1,0 +1,259 @@
+GUIA DO PROJETO SUPERFOOT
+=========================
+Manual simples para localizar, editar e testar o projeto com ajuda de IA.
+
+1. COMO O PROJETO FUNCIONA
+--------------------------
+O Superfoot é um jogo executado no navegador, com uma versão para Windows
+feita com Electron. A interface e a lógica principal são escritas em
+JavaScript. O visual fica principalmente em HTML e CSS.
+
+O index.html monta a página, aplica estilos e carrega vários complementos.
+O arquivo principal do Electron (main.js) cria a janela e abre index.html.
+O index.html carrega o arquivo src/sfmain.bundle.js como um único script.
+Esse bundle contém, em sequência, o conteúdo dos oito arquivos JavaScript
+em src/sfmain/.
+
+Os arquivos em src/sfmain/ são as fontes que devem ser editadas. O bundle é
+um resultado automático: não faça alterações manuais nele, pois a próxima
+compilação pode apagá-las.
+
+2. O QUE É ELECTRON
+-------------------
+Electron é uma ferramenta que abre tecnologias de páginas web dentro de um
+programa de computador. Neste projeto, ele cria a janela do Superfoot,
+configura o ícone e abre index.html. Ele não substitui JavaScript, HTML ou
+CSS: ele hospeda o jogo.
+
+O processo principal está em main.js. A opção nodeIntegration fica desligada
+e contextIsolation fica ligada. O carregamento das faces dos jogadores é
+preparado por esse arquivo e entregue à página depois que ela carrega.
+
+3. ARQUIVOS E PASTAS
+--------------------
+index.html
+  Página do jogo: contém a estrutura HTML, muitos estilos CSS, idioma,
+  preferências, complementos e a chamada que carrega o bundle. Também há
+  scripts complementares depois do carregamento do código principal.
+
+main.js
+  Inicialização do Electron: cria a janela, aponta para index.html e
+  prepara a lista de faces dos jogadores.
+
+package.json
+  Identificação do projeto, arquivo principal do Electron e comando npm
+  "build" para reconstruir o bundle. Não há dependências npm declaradas
+  neste arquivo.
+
+scripts/build-sfmain.js
+  Montador oficial. Junta as fontes na ordem correta, verifica referências
+  e atualiza src/sfmain.bundle.js. Preserve a lista e sua ordem.
+
+organizar-superfoot.js
+  Ferramenta LEGADA para extrair uma versão antiga que ainda guardava o
+  código principal dentro do HTML. Não execute no projeto atual. Para
+  compilar use scripts/build-sfmain.js (ou npm run build).
+
+src/sfmain/
+  Fontes editáveis do código principal, em oito arquivos com nomes que
+  indicam os temas predominantes. A ordem importa, mesmo que não sejam
+  módulos independentes.
+
+src/sfmain.bundle.js
+  Código compilado que index.html carrega. É gerado pelo montador; não
+  editar manualmente.
+
+src/
+  Contém as fontes e o bundle do código principal.
+
+camisas/
+  Imagens de uniformes dos clubes e lista-de-camisas.txt. Os nomes usam
+  o identificador do clube e -1 (casa) ou -2 (fora), em PNG ou WebP.
+  O código consulta a pasta camisas/; não renomeie imagens sem conferir
+  o nome procurado no jogo.
+
+faces/
+  Imagens de rostos fictícios. main.js localiza os arquivos desta pasta e
+  entrega seus nomes e caminhos à página.
+
+SuperFoot-Icon.ico
+  Ícone usado na janela Electron.
+
+README-ORGANIZACAO.txt
+  Resumo rápido da organização. Este guia e o mapa são a referência
+  detalhada.
+
+index.html.backup-2026-12-26T17-53-27-044Z
+  Cópia de segurança existente no projeto. Mantenha-a até confirmar que
+  o jogo está íntegro e preserve-a como referência histórica.
+
+4. ONDE ENCONTRAR CADA FUNCIONALIDADE
+-------------------------------------
+Use estes caminhos como ponto de partida; sistemas interligados podem
+chamar funções de outros arquivos.
+
+• Clubes, dados iniciais, elencos, características, uniformes e posições:
+  src/sfmain/dados-clubes-elencos-e-uniformes.js
+• Motor da partida, simulação, gols, eventos, escalações durante o jogo,
+  táticas, substituições e aba Jogar:
+  src/sfmain/motor-de-partidas-e-interface-ao-vivo.js
+• Finanças, patrocínios, caixa, carreira, transferências do usuário,
+  rankings, títulos e históricos:
+  src/sfmain/financas-carreira-e-historicos.js
+• Desafios online, mercado, empréstimos e transferências entre clubes:
+  src/sfmain/desafios-online-mercado-e-transferencias.js
+• Ligas, copas nacionais e continentais, calendário, seleções e prêmios:
+  src/sfmain/competicoes-copas-e-selecoes.js
+• Salvamento e migração de dados, objetivos, base de jovens, reputação e
+  eventos sazonais:
+  src/sfmain/persistencia-objetivos-base-e-eventos.js
+• Tela Clube, estádio, auxiliares, ligas adicionais, importação/Editor,
+  notícias e alguns sistemas de temporada:
+  src/sfmain/clube-comissao-tecnica-ligas-e-editor.js
+• Transmissão 2D, moral, preleção e ajustes relacionados ao comportamento
+  de clubes controlados pelo computador:
+  src/sfmain/transmissao-2d-moral-e-prelecao.js
+• Tema, modo leve, idioma e estilos visuais gerais:
+  index.html. O idioma e os estilos embutidos não estão todos no bundle.
+• Janela do aplicativo e descoberta das faces:
+  main.js.
+• Imagens de camisas:
+  pasta camisas/. Imagens de faces:
+  pasta faces/.
+
+Para detalhes, funções relacionadas e sistemas que podem ser afetados,
+consulte MAPA_DE_FUNCIONALIDADES.txt.
+
+5. COMO ACHAR UMA FUNÇÃO NO VS CODE
+-----------------------------------
+1. Abra a busca geral com Ctrl + Shift + F.
+2. Digite o nome da tela, o texto que aparece no jogo ou um nome de função.
+3. Confira se os resultados estão em src/sfmain/ ou em index.html.
+4. Abra o resultado e leia também os comentários próximos.
+5. Antes de editar, veja outras ocorrências do mesmo nome: pode haver uma
+   função que substitui ou amplia outra mais adiante no bundle.
+
+Dica: em JavaScript, nomes como play, render, save, newSeason e proc são
+pontos de integração. A busca por eles pode mostrar chamadas e versões
+ampliadas em arquivos posteriores. Não altere todas as ocorrências sem
+entender o papel de cada uma.
+
+6. COMO PEDIR UMA ALTERAÇÃO A UMA IA
+------------------------------------
+Diga o que quer mudar e, principalmente, o que precisa permanecer igual.
+Peça que a IA primeiro encontre a função responsável, explique os efeitos
+em outros sistemas, faça a menor mudança possível e não mude regras não
+mencionadas. Depois peça uma lista de testes realizados e não realizados.
+
+Exemplos de pedidos:
+
+"Quero alterar a quantidade de jogadores que aparecem na lista de
+transferências. Analise o sistema responsável e explique como fazer isso
+sem alterar outras funcionalidades. Não mude valores de contratos nem as
+regras de contratação."
+
+"Quero trocar uma camisa de um clube. Encontre o nome de arquivo que o jogo
+procura, confirme a convenção de casa e fora e não altere o código do jogo."
+
+"Quero mudar a aparência da tela inicial. Primeiro identifique os estilos
+em index.html e explique o que será afetado. Não altere a lógica nem os
+textos do jogo."
+
+"Quero ajustar um dado de um clube. Localize o registro correto em
+src/sfmain/dados-clubes-elencos-e-uniformes.js, confirme se é um valor de
+configuração e explique se afeta carreira nova, carreira existente ou ambas."
+
+"Revise esta alteração sem editar nada. Compare com a versão anterior e
+aponte possíveis efeitos em salvamento, partidas e competições."
+
+7. COMO TESTAR UMA ALTERAÇÃO
+----------------------------
+1. Faça uma cópia/commit no Git antes de começar.
+2. Mude uma coisa por vez e guarde quais arquivos foram alterados.
+3. Depois de mexer em uma fonte do bundle, execute na pasta principal:
+
+   npm run build
+
+   Alternativamente, execute: node scripts/build-sfmain.js
+
+4. Confira se o montador terminou sem erro. Ele deve atualizar
+   src/sfmain.bundle.js; index.html carrega esse bundle pelo caminho
+   relativo e não precisa receber o código inteiro.
+5. Abra o jogo pelo método já usado no seu projeto. O main.js abre a janela
+   Electron, mas package.json não define um comando "start". Não suponha
+   que exista um comando npm para iniciar o app.
+6. Teste a tela ou fluxo alterado e também os pontos relacionados listados
+   no mapa. Para mudanças de carreira, teste carregar, salvar, fechar e
+   reabrir usando uma carreira de teste sempre que possível.
+7. Veja o Console/DevTools do Electron se algo não carregar.
+8. Confirme no Git quais arquivos mudaram. Não aceite mudança no bundle sem
+   correspondente alteração nas fontes ou na compilação.
+
+A compilação valida o processo de montagem e a igualdade do código-fonte
+concatenado. Ela não substitui abrir o jogo, jogar partidas ou testar saves.
+
+8. COMO RECONSTRUIR O ARQUIVO PRINCIPAL
+--------------------------------------
+A edição normal é feita nos oito arquivos dentro de src/sfmain/. O montador
+scripts/build-sfmain.js junta os conteúdos na ordem listada no próprio
+montador e gera src/sfmain.bundle.js. O index.html carrega esse arquivo
+externamente como um script único.
+
+Nunca carregue cada fonte com uma tag <script> separada. Os arquivos usam
+nomes e variáveis compartilhados, e alguns sistemas ampliam funções
+anteriores. A concatenação preserva o escopo e a ordem esperados.
+
+9. COMO EVITAR ERROS
+--------------------
+• Não edite src/sfmain.bundle.js à mão.
+• Não mude a ordem no montador, nem mova funções entre arquivos sem uma
+  análise das referências e dos sobrescritores.
+• Não transforme as fontes em módulos ou tags independentes.
+• Não remova código porque parece antigo ou repetido. Ele pode ser um
+  ajuste posterior intencional.
+• Não altere dados, probabilidades, cálculos, textos ou regras fora do
+  pedido.
+• Faça backup/commit antes de alterar. Compile após editar fonte.
+• Preserve nomes e extensões de imagens e pastas; vários caminhos dependem
+  deles.
+• Teste primeiro com uma carreira descartável e evite sobrescrever saves
+  importantes.
+• Se você editou uma fonte, é normal que ela passe a divergir do bundle
+  anterior: npm run build atualiza o bundle a partir das fontes. Se o
+  montador apontar uma estrutura inesperada no index.html ou outra falha,
+  pare e investigue; não tente contornar a validação do index.html.
+• Não execute organizar-superfoot.js: é uma ferramenta antiga de extração.
+
+10. COMO VOLTAR A UMA VERSÃO ANTERIOR COM GIT
+--------------------------------------------
+O Git guarda versões do código. Antes de uma mudança, confira o painel
+Controle do Código-Fonte do VS Code e faça um commit com uma descrição,
+por exemplo: "Antes de alterar a lista de jogadores".
+
+Para desfazer somente alterações ainda não registradas, use a opção
+Descartar Alterações no VS Code com atenção: ela apaga o trabalho local
+selecionado. Confira o diff antes.
+
+Para voltar a uma versão registrada, use o histórico do Git/VS Code para
+localizar o commit e restaurar os arquivos desejados. Uma alternativa segura
+é criar uma nova branch a partir do commit anterior, em vez de apagar o
+histórico compartilhado. Não use reset forçado nem sobrescreva a branch
+remota se não tiver certeza.
+
+O bundle é compilado. Ao restaurar fontes de um commit, execute novamente
+o montador para que src/sfmain.bundle.js corresponda às fontes restauradas.
+
+11. NOTAS SOBRE OS DADOS E AS CÓPIAS
+------------------------------------
+O projeto tem um backup de index.html, mas isso não é um backup completo
+nem uma garantia de recuperação de saves dos jogadores. O jogo guarda
+informações no navegador, incluindo localStorage e IndexedDB. O próprio
+jogo tem recursos de backup de carreira; use-os antes de testar código que
+possa interferir em salvamento.
+
+Os dados dos clubes e muitas regras estão misturados ao JavaScript. Nem
+todos os dados de um elenco são uma simples lista isolada: há geradores,
+importação e dados persistidos no aparelho. Confirme com a IA onde o dado
+é usado antes de editar.
+
+FIM DO GUIA

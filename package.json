@@ -3,5 +3,8 @@
   "version": "2.1.0",
   "description": "SuperFoot - Jogo de futebol manager",
   "author": "SuperFoot",
+  "scripts": {
+    "build": "node scripts/build-sfmain.js"
+  },
   "main": "main.js"
 }

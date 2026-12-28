@@ -1,0 +1,270 @@
+MAPA DE FUNCIONALIDADES DO SUPERFOOT
+====================================
+Índice dos sistemas do código principal e dos complementos da página.
+
+IMPORTANTE SOBRE A ARQUITETURA
+------------------------------
+O bundle é compilado por concatenação. A sequência dos arquivos abaixo é
+obrigatória. Os nomes indicam o assunto predominante, mas cada arquivo
+pode conter ganchos que conversam com os demais. Não carregue os arquivos
+como scripts independentes e não mude sua ordem sem validar dependências.
+
+ORDEM DO BUNDLE
+---------------
+1. src/sfmain/dados-clubes-elencos-e-uniformes.js
+2. src/sfmain/motor-de-partidas-e-interface-ao-vivo.js
+3. src/sfmain/financas-carreira-e-historicos.js
+4. src/sfmain/desafios-online-mercado-e-transferencias.js
+5. src/sfmain/competicoes-copas-e-selecoes.js
+6. src/sfmain/persistencia-objetivos-base-e-eventos.js
+7. src/sfmain/clube-comissao-tecnica-ligas-e-editor.js
+8. src/sfmain/transmissao-2d-moral-e-prelecao.js
+
+CATEGORIA: DADOS DO JOGO
+========================
+
+Clubes, ligas, dados e elencos iniciais
+Arquivo: src/sfmain/dados-clubes-elencos-e-uniformes.js
+Principais referências: CL e os registros de clubes por liga; start(),
+realS(), real(), seedR(), spFill().
+O que faz: reúne os registros-base de clubes, divisões, força, estádios,
+capacidade, técnicos e informações usadas na criação dos elencos.
+Pode afetar: criação de carreira, ligas, força dos times, mercado, calendário,
+campeonatos e dados importados. Uma mudança em dados-base não altera
+necessariamente os jogadores que já estão gravados em uma carreira.
+
+Características e geração de jogadores
+Arquivo: src/sfmain/dados-clubes-elencos-e-uniformes.js
+Principais referências: listas de características, realS(), geradores de
+nomes e funções de laterais como dSlots() e dPick().
+O que faz: contém dados e ferramentas usadas na criação/organização de
+jogadores e posições. Há dados grandes e registros próximos; não remova
+linhas por parecerem somente texto.
+Pode afetar: novos elencos, Editor, escalação, desempenho e exibição dos
+jogadores. Confirmar o fluxo antes de alterar qualquer atributo.
+
+Camisas, uniformes, aparência e funções de posição
+Arquivo: src/sfmain/dados-clubes-elencos-e-uniformes.js
+Principais referências: kitGet(), helpers de uniforme e seleção de camisa;
+consulte também as ocorrências de "CAMISAS OFICIAIS" e "LATERAIS".
+O que faz: fornece dados e funções para camisa desenhada ou imagem oficial,
+cores e encaixe de defensores nas vagas da linha.
+Pode afetar: campinho de escalação, partida normal e transmissão 2D.
+Imagens reais ficam na pasta camisas/, não no bundle. Consulte também
+camisas/lista-de-camisas.txt para a convenção dos nomes.
+
+CATEGORIA: PARTIDAS E JOGABILIDADE
+=================================
+
+Simulação e eventos da partida
+Arquivo: src/sfmain/motor-de-partidas-e-interface-ao-vivo.js
+Principais referências: nm(), pwr(), goal(), step(), step1(), ai(), fin().
+O que faz: cria o estado da partida, calcula ações e processa eventos e
+resultado. O arquivo também contém comentários específicos de narração,
+VAR, acréscimos, lesões, cartões, substituições e decisões da IA.
+Pode afetar: placar, estatísticas, cansaço, lesões, suspensões, calendário,
+classificação, finanças, moral e salvamento. Regras e probabilidades exigem
+cuidado especial; não alterar em uma refatoração documental.
+
+Tela ao vivo, escalação, tática e controles da partida
+Arquivo: src/sfmain/motor-de-partidas-e-interface-ao-vivo.js
+Principais referências: play(), tick(), tick0(), live(), openSub(), doSub(),
+liveTac(), pauseT(), skip().
+O que faz: desenha e controla a partida do usuário, pausa, intervalo,
+substituições, táticas, preferências de som e velocidade.
+Pode afetar: motor, resultado, formação, disponibilidade de jogadores,
+interface e sincronização com a transmissão 2D.
+
+Transmissão 2D
+Arquivo: src/sfmain/transmissao-2d-moral-e-prelecao.js
+Principais referências: window.sf2dOpen, window.sf2dKits, window.sf2dBusy;
+procure também sf2d, tick0(), play(), pauseT() e render().
+O que faz: encena em 2D os eventos produzidos pela partida oficial; não é
+um segundo motor de resultado. Coordena relógio, kits, controles e cenas.
+Pode afetar: exibição e temporização da partida, kits e chamadas do motor.
+
+Táticas e preparação antes do jogo
+Arquivo: src/sfmain/motor-de-partidas-e-interface-ao-vivo.js e
+src/sfmain/transmissao-2d-moral-e-prelecao.js
+Principais referências: sxFmUI(), lvTac(), setTc(), prlNeed(), prlData(),
+prlOpen(), prlApply().
+O que faz: a primeira fonte reúne controles táticos da partida; a segunda
+inclui preleção do auxiliar e informações de moral.
+Pode afetar: escalação, força usada na partida, decisão do auxiliar e UI.
+
+CATEGORIA: CARREIRA, FINANÇAS E MERCADO
+=======================================
+
+Finanças, caixa e patrocínios
+Arquivo: src/sfmain/financas-carreira-e-historicos.js
+Principais referências: SPB, seções FINANÇAS / Economia por liga, fAdd() e
+grPay(). A integração da folha mensal payMonth() está na fonte de Clube.
+O que faz: dados e lógica de patrocínio, entradas e saídas do caixa e telas
+financeiras.
+Pode afetar: salários, contratações, estádio, metas, orçamento e demissão.
+A aba Clube e a folha mensal também têm complementos em
+src/sfmain/clube-comissao-tecnica-ligas-e-editor.js.
+
+Carreiras, slots e salvamento
+Arquivo: slots/backup da carreira em
+src/sfmain/financas-carreira-e-historicos.js;
+salvamento compacto e migração em
+src/sfmain/persistencia-objetivos-base-e-eventos.js.
+Principais referências: load(), svWrite(), pkStr(), pkParse() e funções com
+prefixos de slots/backup na fonte de finanças.
+O que faz: salva, carrega, migra e resume carreiras; a camada da página
+index.html prepara o IndexedDB antes de carregar o jogo.
+Pode afetar: perda/incompatibilidade de saves, telas de início, slots e
+recuperação. Sempre testar em dados de teste e nunca usar a carreira única
+importante como primeira validação.
+
+Compras, vendas e empréstimos do usuário
+Arquivo: src/sfmain/financas-carreira-e-historicos.js
+Principais referências: buy(), sell() e seções VENDA / EMPRÉSTIMO.
+O que faz: trata ações de mercado iniciadas pelo técnico e registra
+movimentações da carreira.
+Pode afetar: caixa, elenco, folha salarial, contratos, histórico e regras
+de transferência da IA.
+
+Mercado e transferências entre clubes
+Arquivo: src/sfmain/desafios-online-mercado-e-transferencias.js
+Principais referências: mFind(), mList(), trWhy(), trLog(), aiWin() e
+seções REGRAS DE TRANSFERÊNCIA / Transferências.
+O que faz: procura de jogadores, detalhes, filtros, mercado da IA, regras
+de elegibilidade, propostas, empréstimos e histórico de transferências.
+Pode afetar: elencos, caixa, salários, calendário de janelas, registros de
+mercado, notícias, clubes e histórico dos jogadores.
+Complementos de notícias relacionadas ficam em
+src/sfmain/clube-comissao-tecnica-ligas-e-editor.js.
+
+Técnicos, auxiliares, aposentadoria e clube
+Arquivo: src/sfmain/clube-comissao-tecnica-ligas-e-editor.js
+Principais referências: vClube(), vEst(), auInit(), vAux(), axRun(), rtRun().
+O que faz: tela Clube, estádio, base/treino, aposentadorias e comissão
+(técnicos e auxiliares). Há regras de folha, manutenção e contratações.
+Pode afetar: finanças, tela Clube, funcionamento da IA durante partidas,
+mercado de técnicos e eventos de temporada. Há consulta cruzada à moral
+na última parte do bundle.
+
+CATEGORIA: CAMPEONATOS E TEMPORADAS
+===================================
+
+Ligas, copas nacionais/continentais e calendário
+Arquivo: src/sfmain/competicoes-copas-e-selecoes.js
+Principais referências: dayM(), rec(), lbAdv(), tieB(), tieW(), ncDay(),
+ncAdv(), newSeason() e funções prefixadas por torneio (uc*, cf*, mc*, wc*).
+O que faz: agenda, simula/avança competições, registra campeões, organiza
+classificações e exibe competições e calendário. Inclui torneios de clubes
+e seleções.
+Pode afetar: motor de partidas, participantes, classificação, premiações,
+histórico, salvamento, novos convites e temporada seguinte.
+Observação: outras fontes estendem ganchos de temporada e acrescentam
+competições/ligas. A busca por newSeason pode mostrar mais de uma camada.
+
+Copas de base e objetivos da diretoria
+Arquivo: src/sfmain/persistencia-objetivos-base-e-eventos.js
+Principais referências: obGen(), tpTick(), vBase() e comentários OBJETIVOS,
+TAÇA DAS PROMESSAS e Peneira internacional.
+O que faz: metas da diretoria, eventos e competições de jovens, base e
+busca de jogadores.
+Pode afetar: calendário, jogadores jovens, finanças, reputação, convites e
+transição de temporada.
+
+CATEGORIA: INTERFACE, EDIÇÃO E CONTEÚDO VISUAL
+=============================================
+
+Editor e importação de elencos
+Arquivo: src/sfmain/clube-comissao-tecnica-ligas-e-editor.js
+Principais referências: procure por IMPORTAR DO TRANSFERMARKT, IMPORTAR
+LIGA INTEIRA, ELENCOS ONLINE e pelas funções de Editor próximas a esses
+comentários.
+O que faz: importa e edita dados de times/jogadores; o arquivo também
+contém ligas adicionais e integrações relacionadas.
+Pode afetar: dados locais salvos, elencos, características, uniformes,
+ranking online e novas carreiras. O Editor persiste informações no aparelho.
+
+Interface geral, idioma e tema
+Arquivo: index.html (CSS e complementos embutidos); interface principal
+das telas também está nos arquivos do bundle.
+Principais referências: procure por "IDIOMA", "Tema do SuperFoot",
+"sfThemeSet", "sfLiteSet", "vJogar", "vClube", "vMerc" ou texto da tela.
+O que faz: estrutura da página, estilos, idioma, tema e alguns scripts que
+complementam telas depois que o bundle carrega.
+Pode afetar: todas as telas e a sequência de inicialização. Não mover scripts
+para dentro/fora do bundle sem validar a ordem.
+
+Faces e imagens
+Arquivos: main.js e pasta faces/ (rostos); fonte de uniformes e pasta
+camisas/ (camisas); SuperFoot-Icon.ico (ícone da janela).
+Principais referências: loadFaces() em main.js; procure sfFaceSrc,
+"CAMISAS OFICIAIS" e kitGet() nas fontes.
+O que faz: fornece rostos e camisas visuais. Os arquivos gráficos não devem
+ser modificados em uma refatoração de organização.
+Pode afetar: exibição de jogadores, partidas, telas e tamanho de distribuição.
+
+CATEGORIA: ONLINE E SISTEMAS ADICIONAIS
+======================================
+
+Desafios online entre amigos e ranking de técnicos
+Arquivo: src/sfmain/desafios-online-mercado-e-transferencias.js
+Principais referências: sbRpc(), dzTeam(), dzFriend(), dzBoot(), rkCarOk(),
+rkMyPts() e seções Desafio online / RANKING MUNDIAL.
+O que faz: comunicação opcional com o serviço online, criação/uso de código
+de desafio, placar online e ranking.
+Pode afetar: conexão, dados de desafio, carreira elegível ao ranking e telas
+online. O funcionamento sem rede tem caminhos alternativos descritos no
+código.
+
+Notícias e eventos da temporada
+Arquivo principal: src/sfmain/clube-comissao-tecnica-ligas-e-editor.js;
+alguns eventos e ganchos ficam em
+src/sfmain/persistencia-objetivos-base-e-eventos.js.
+Principais referências: procure ESPN NEWS, "TORCIDA", "RECORDE DE PÚBLICO",
+"RUMORES" e nomes de funções próximos dos comentários.
+O que faz: agrega manchetes de resultados, contratações e ocorrências do
+jogo/temporada.
+Pode afetar: textos e telas de notícias, público, transferências e hooks de
+dia/temporada. Preservar textos apresentados ao jogador.
+
+ARQUIVOS DE EXECUÇÃO E COMPILAÇÃO
+=================================
+
+Entrada da janela do aplicativo
+Arquivo: main.js
+Principais referências: criarJanela(), loadFaces(), app.whenReady().
+O que faz: configura a janela Electron e carrega index.html.
+Pode afetar: abertura do aplicativo, tamanho da janela, ícone e acesso a
+faces.
+
+Carregamento da página
+Arquivo: index.html
+Principais referências: script de armazenamento antes da inicialização,
+"src/sfmain.bundle.js" e scripts complementares posteriores.
+O que faz: monta a página, aguarda a preparação de dados e carrega o bundle
+principal único.
+Pode afetar: inicialização, saves, ordem de execução e carregamento de
+scripts auxiliares.
+
+Compilação
+Arquivo: scripts/build-sfmain.js
+Principais referências: lista modulos, conferirFontes(), executar().
+O que faz: une exatamente as oito fontes na ordem definida e atualiza
+src/sfmain.bundle.js. package.json disponibiliza o comando npm run build.
+Pode afetar: somente o artefato compilado e, caso se altere o código do
+montador, o processo de geração. Não deve simplificar ou transformar a
+lógica das fontes.
+
+OBSERVAÇÕES DE MANUTENÇÃO
+========================
+• As oito fontes têm tamanhos e temas diferentes; alguns misturam temas.
+  Os nomes são guias, não uma afirmação de isolamento entre sistemas.
+• Há funções ampliadas/substituídas por versões posteriores. Isso é parte
+  da arquitetura atual e não deve ser removido como duplicação aparente.
+• Existem dados extensos embutidos em fontes; a busca pode retornar linhas
+  muito grandes. Evite substituir trechos inteiros sem necessidade.
+• organizar-superfoot.js é um extrator legado da versão anterior. Não usar
+  para compilar a versão atual.
+• Não foram inventadas funções para sistemas sem identificação clara; use
+  a busca no VS Code e siga os comentários próximos à lógica real.
+
+FIM DO MAPA
