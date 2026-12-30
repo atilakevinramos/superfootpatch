@@ -1,0 +1,87 @@
+TABELA DE CARACTERÍSTICAS DO SUPERFOOT
+=======================================
+Efeitos de todas as 45 características dos jogadores nas partidas.
+
+LEGENDA
+-------
+* Em DOURADO no jogo: características com bônus próprio ou características
+  exclusivas de craque com efeito especial.
+* As demais características têm efeito menor (bônus de setor, peso de gol ou
+  assistência, fôlego, pênaltis, faltas ou chuva).
+* Os valores são aproximações tiradas do código do jogo.
+
+BÔNUS DIRETO NOS SETORES (comuns)
+---------------------------------
+Cada característica desta lista vale +0,3% por jogador, até +3% no total.
+
+ATAQUE:
+  Fin  Finalização        +0,3% no ataque por jogador. Peso 1,1x para marcar.
+  Dri  Drible             +0,3% no ataque. Peso 1,04x para marcar e 1,05x para assistência.
+  Piv  Pivô               +0,3% no ataque. Peso 1,05x para assistência. Na chuva, reduz em 2% a perda de chance (até 2 pivôs).
+  Pas  Passe              +0,3% no ataque. Peso 1,12x para assistência. +4 na nota de escanteio. Com 2+ de Pas/Vis/Gar/Mae, a chuva tira só 1,5% por nível.
+  Vis  Visão              +0,3% no ataque. Peso 1,12x para assistência. +3 na nota de escanteio. Entra no grupo de chuva com Pas/Gar/Mae.
+  Chu  Chute de longe     +0,3% no ataque. Peso 1,08x para marcar. +6 na nota de falta. Na chuva, perde 22% de peso para marcar por nível.
+  Sdb  Saída de bola      +0,3% no ataque.
+  Cri  Criatividade       +0,3% no ataque. Peso 1,12x para assistência. Na chuva, ganha 15% no peso de assistência.
+
+DEFESA:
+  Des  Desarme            +0,3% na defesa por jogador.
+  Mar  Marcação           +0,3% na defesa.
+  Ant  Antecipação        +0,3% na defesa.
+  Pos  Posicionamento     +0,3% na defesa.
+  Ref  Reflexos           +0,3% na defesa.
+  Aér  Jogo aéreo         +0,3% na defesa. Ajuda a escolher quem cabeceia e o desempenho em bolas altas.
+  Sai  Saída do gol       +0,3% na defesa.
+  Col  Colocação          +0,3% na defesa. Goleiro com Col/Par/Mur sofre menos com bola escorregando na chuva.
+  Lid  Liderança          +0,3% na defesa. Chance 1,4x maior de ser escolhido em briga generalizada (mais risco de expulsão). O bônus de capitão vem da nota de liderança, não só desta característica.
+  For  Força              +0,3% na defesa.
+  Imu  Impulsão           +0,3% na defesa. Peso 1,04x para marcar. Ajuda em bolas altas.
+  Con  Concentração       +0,3% na defesa.
+
+CARACTERÍSTICAS COM BÔNUS PRÓPRIO (DOURADAS)
+--------------------------------------------
+  Mae  Maestro               +3% no meio-campo por jogador, até +5%. Peso 1,25x para assistência. Entra no grupo de chuva com Pas/Vis/Gar.
+  Afg  Ala-foguete           +2% no ataque por jogador, até +4%. Peso 3,6x para marcar e 1,8x para assistência.
+  GLf  Garçom da linha de fundo  +0,8% no ataque por jogador (o teto de +4% é dividido com Afg). Peso 5,5x para assistência. O time inteiro ganha peso maior de gol de cabeça (Cabeceio passa de 1,04x para 1,15x).
+  Crr  Carrapato             +2% na defesa por jogador, até +4%.
+  Par  Paredão               +2,5% na defesa por jogador, até +5%. Goleiro sofre menos com bola escorregando na chuva.
+  Xer  Xerifão               +2% na defesa por jogador (o teto de +5% é dividido com Par e Mot).
+  Mot  Motorzinho            +1% no ataque e +0,8% na defesa por jogador. Acumula 25% menos desgaste e perde 25% menos energia.
+  Lnt  Goleiro-linha         +1,2% no ataque por jogador, até +4%.
+  Dec  Decisivo               Depois dos 75 minutos, empatando ou perdendo: +4% no ataque por jogador, até +6%. Peso 1,15x para marcar.
+  Vel  Velocidade            Só com a instrução Contra-ataque: +1% no ataque por jogador, até +3%. Peso 1,04x para marcar e cerca de 1,04x para assistência.
+
+CARACTERÍSTICAS EXCLUSIVAS DE CRAQUE
+------------------------------------
+  Par  Paredão               Ver acima (bônus próprio de defesa).
+  Mur  Muralha               Reduz em 10% a chance de o adversário converter pênalti. Goleiro sofre menos com bola escorregando na chuva.
+  Lnt  Goleiro-linha         Ver acima (bônus próprio de ataque).
+  Xer  Xerifão               Ver acima (bônus próprio de defesa).
+  ZgA  Zagueiro-artilheiro   Peso 2,4x para marcar, principalmente em bola parada.
+  Rac  Raçudo                Acumula 25% menos desgaste e perde 25% menos energia.
+  Mae  Maestro               Ver acima (bônus próprio de meio-campo).
+  Gar  Garçom                Peso 1,7x para dar assistência.
+  Mot  Motorzinho            Ver acima (bônus próprio de ataque/defesa e fôlego).
+  Mat  Matador               Peso 1,6x para marcar. +3% na chance de converter pênalti.
+  Car  Carrasco              Peso 1,7x para marcar em jogos grandes, clássicos, copas e competições continentais.
+  Vov  Vovô artilheiro       Depois dos 32 anos quase não perde força. Demora mais para se aposentar.
+  Imp  Imparável             Cada gol marcado na partida aumenta +0,7 no peso do próximo gol. Com 1 gol: 1,7x; com 2 gols: 2,4x.
+  Afg  Ala-foguete           Ver acima (bônus próprio de ataque).
+  GLf  Garçom da linha de fundo  Ver acima (bônus próprio de ataque e assistência).
+  Crr  Carrapato             Ver acima (bônus próprio de defesa).
+
+DEMAIS CARACTERÍSTICAS
+----------------------
+  Cab  Cabeceio              Peso 1,04x para marcar; sobe para 1,15x se o time tem um GLf. Na chuva, ganha 12% de peso para marcar. Ajuda em bolas altas.
+  Cbf  Cobr. de faltas       Soma +10 na nota de cobrança de falta e faz o jogador ser escolhido como batedor.
+  Res  Resistência           Acumula 15% menos desgaste e perde 15% menos energia.
+  Fol  Fôlego                Acumula 15% menos desgaste e perde 15% menos energia.
+  Fri  Frieza                +4% na chance de converter pênalti. Na disputa de pênaltis, tem prioridade na ordem dos batedores e 12% de chance de cavadinha.
+  Pên  Pegador de pênalti    Reduz em 5% a chance de o adversário converter pênalti.
+  Bat  Batedor oficial       Tem prioridade grande na escolha do batedor e +9% na chance de converter pênalti.
+
+OBSERVAÇÕES
+-----------
+* Fôlego/Resistência e Raçudo/Motorzinho se acumulam de forma multiplicativa.
+* Na chuva, times sem 2+ de Pas/Vis/Gar/Mae perdem 6% de chance de gol por nível (menos 2% por Pivô, até 2 pivôs). Também aumentam faltas, cartões, escanteios e gols de falta.
+* A transmissão 2D usa as características apenas para escolher o tipo de lance mostrado. O resultado da partida vem do motor de partida.

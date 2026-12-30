@@ -2430,7 +2430,7 @@ function safWarnMod(){const a=S.saf,U=T[S.u];evCss();return`<div class="ov" styl
 <div class="evsg"><div class="evsl" style="background-image:linear-gradient(180deg,rgba(6,16,45,.15),rgba(6,16,45,.55)),url(${EVA.safl})"><span class="evscr2">${cr(U.n,84)}</span><span class="evinv">🏢 ${a.n}</span></div>
 <div class="evtx"><p>O grupo <em>${a.n}</em>, dono do futebol do <em>${U.n}</em>, acha que o clube merece um técnico de mais nome. Sua reputação hoje é <em>${Math.round(repGet())}</em>, e eles esperam pelo menos <em>${safNeed()}</em>.</p><hr><p>Por enquanto você fica, mas se os <em>resultados não vierem</em>, eles podem <em>te demitir</em> e trazer um treinador famoso. Vencer jogos e títulos aumenta sua reputação.</p></div></div>
 <div class="evft evgr"><button class="evok" onclick="S.saf.wn=2;save();render()">✔ Entendi</button></div></div></div>`}
-function safFire(){const av=i=>T[i].sq.reduce((a,q)=>a+q.f,0)/T[i].sq.length,me=av(S.u),ok=[...T.keys()].filter(i=>i!=S.u&&T[i].div<'X'&&!/^(enb|esb|deb|ptb|arb|cob|clb|uyb|itb|frb|pyb|tkb|nlb|ecb)$/.test(T[i].div)),pool=ok.filter(i=>av(i)<=me+2),used=new Set(T.map(t=>t.co)),L=SAFCO.filter(n=>!used.has(n)&&(!S.coach||S.coach.n!=n));
+function safFire(){if(window.MS_NOFIRE || (window.MS && window.MS.on && window.MS.nofire))return;const av=i=>T[i].sq.reduce((a,q)=>a+q.f,0)/T[i].sq.length,me=av(S.u),ok=[...T.keys()].filter(i=>i!=S.u&&T[i].div<'X'&&!/^(enb|esb|deb|ptb|arb|cob|clb|uyb|itb|frb|pyb|tkb|nlb|ecb)$/.test(T[i].div)),pool=ok.filter(i=>av(i)<=me+2),used=new Set(T.map(t=>t.co)),L=SAFCO.filter(n=>!used.has(n)&&(!S.coach||S.coach.n!=n));
  let nm=L.length?pick(L):pick(SAFCO);try{const c=coPick(S.u,Math.max(safNeed(),repGet()+10));nm=coTake(c,S.u)}catch(e){}S.safNw={ti:S.u,co:nm,inv:S.saf.n};S.fwy='saf';S.fired=true;S.jobs=shuf(pool.length>=4?pool:ok).slice(0,5);
  try{fdAdd('bs','🏢 '+T[S.u].n+' demite o técnico e anuncia '+S.safNw.co,'Os donos da SAF do '+T[S.u].n+', o grupo '+S.safNw.inv+', decidiram trocar o comando técnico e trouxeram '+S.safNw.co+', um nome de mais peso no futebol.',{c:S.u,me:1,pr:4,tg:[T[S.u].n,'SAF']})}catch(e){}}
 function safChkW(){safChkW.o.apply(this,arguments);try{if(typeof FANT!='undefined'&&FANT)return;if(!safOn())return;const a=S.saf;if(a.ev)return;if(!safLow())return;
@@ -3218,17 +3218,16 @@ setTimeout(check,500);
     if(typeof FANT!='undefined'&&FANT){alert('Saia da Copa Fantasia para simular temporadas na carreira.');return}
     if(S.wnat){alert('Termine a Copa do Mundo antes de simular temporadas.');return}
     if(S.st=='live'||S.pp||S.sh||S.ps){alert('Termine ou pule a partida atual antes de simular temporadas.');return}
-    if(S.fired){alert('Você está desempregado. Aceite uma proposta de emprego antes de simular temporadas.');return}
-    var U=T[S.u],sn=S.sn||1,end=S.r>=CAL.length,asOn=false;
+    var U=T[S.u],unemp=!!S.fired,sn=S.sn||1,end=S.r>=CAL.length,asOn=false;
     try{asOn=localStorage.getItem('sf_ms_as')==='1'}catch(e){}
     msBox('<div class="msh">⏩ Simular várias temporadas</div><div class="msb">'+
-      '<div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">'+cr(U.n,40)+'<div><b style="font-size:19px">'+U.n+'</b><div class="msmu">'+sfDv(U.div)+' · Temporada '+sn+(end?' · fim de temporada':'')+'</div></div></div>'+
+      '<div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">'+(unemp?'':'<div>'+cr(U.n,40)+'</div>')+'<div><b style="font-size:19px">'+(unemp?'Desempregado':U.n)+'</b><div class="msmu">'+(unemp?'Sem clube':sfDv(U.div))+' · Temporada '+sn+(end?' · fim de temporada':'')+'</div></div></div>'+
       '<p>O jogo simula as temporadas seguidas, no automático, como no botão <b>Simular a temporada</b>: seus jogos são jogados pelo computador (escalação escolhida pela energia). Tabelas, campeões, transferências, caixa e o resto da carreira continuam valendo. Cada temporada pode levar de alguns segundos a cerca de um minuto, dependendo do computador.</p>'+
       (end?'<p class="msmu">Você já está no fim da temporada '+sn+'. A simulação começa na temporada '+(sn+1)+'.</p>':'')+
       '<div class="msf"><label>Quantas temporadas simular? (1 a 50)<input id="msn" type="number" min="1" max="50" step="1" value="5" inputmode="numeric"></label></div>'+
       '<label class="msck"><input type="checkbox" id="msas"'+(asOn?' checked':'')+'><span><b>💼 Deixar o auxiliar contratar e cuidar das finanças do clube</b><small>Marcado: durante a simulação, o auxiliar contrata jogadores na janela, vende e empresta os excedentes, aceita propostas boas, sobe a base, faz obras no estádio, paga o bicho e responde a amistosos, usando o caixa do clube. Desmarcado: nada muda, o jogo segue como já é.</small></span></label>'+
       '<label class="msck"><input type="checkbox" id="msnf" checked><span><b>🛡️ Não ser demitido durante a simulação</b><small>Marcado: mesmo se o clube for mal, você não é demitido (útil para criar conteúdo). Desmarcado: vale a regra normal (pode ser demitido).</small></span></label>'+
-      '<div class="msw">⚠️ Isso avança a sua carreira de verdade. Se você for demitido durante a simulação, o jogo aceita a primeira proposta de emprego e continua. Se quiser guardar o momento atual, baixe uma cópia do save (Preferências › Backup) antes.</div>'+
+      '<div class="msw">⚠️ Isso avança a sua carreira de verdade. Se você for demitido durante a simulação, o jogo aceita a primeira proposta de emprego e continua. Se começar desempregado, o jogo simula as temporadas sem clube e mostra as propostas ao final. Se quiser guardar o momento atual, baixe uma cópia do save (Preferências › Backup) antes.</div>'+
       '<div class="msbt"><button class="msy" onclick="msStart()">▶ Simular</button><button class="msn" onclick="msClose()">Cancelar</button></div></div>');
     var inp=msEl('msn');
     if(inp){try{inp.focus();inp.select()}catch(e){}}
@@ -3237,7 +3236,7 @@ setTimeout(check,500);
     if(msRun())return;
     var inp=msEl('msn'),n=Math.round(+(inp&&inp.value));
     if(!isFinite(n)||n<1||n>MAXS){alert('Escolha um número de temporadas entre 1 e 50.');return}
-    if(typeof S=='undefined'||!T||!T.length||S.u==null||!T[S.u]||S.st=='live'||S.pp||S.sh||S.ps||S.fired||S.wnat||(typeof FANT!='undefined'&&FANT)){msOpen();return}
+    if(typeof S=='undefined'||!T||!T.length||S.u==null||!T[S.u]||S.st=='live'||S.pp||S.sh||S.ps||S.wnat||(typeof FANT!='undefined'&&FANT)){msOpen();return}
     var ck=msEl('msas'),as=!!(ck&&ck.checked);
     try{localStorage.setItem('sf_ms_as',as?'1':'0')}catch(e){}
     var nf=msEl('msnf'),nofire=!!(nf&&nf.checked);
@@ -3271,7 +3270,7 @@ setTimeout(check,500);
     try{var L=Array.prototype.slice.call(t.sq||[]).sort(function(a,b){return b.f-a.f}).slice(0,11);return L.length?Math.round(L.reduce(function(a,q){return a+q.f},0)/L.length*10)/10:0}catch(e){return 0}
   }
   function msRecord(X){
-    var U=T[S.u]||{n:'—',div:'',sq:[]},i=S.u,y=YR();
+    var U=T[S.u]||{n:'—',div:'',sq:[]},i=S.u,y=YR(),unemp=!!S.fired;
     var before=[];
     try{before=(S.tro||[]).filter(function(t){return t.n==U.n&&t.y==y}).map(function(t){return t.c})}catch(e){}
     try{if(!S.fired&&S.st=='idle'&&S.r>=CAL.length)trCheck()}catch(e){}
@@ -3279,10 +3278,10 @@ setTimeout(check,500);
     try{
       var LB={};
       try{(typeof CHX!='undefined'?CHX:[]).forEach(function(z){LB[z[0]]=z[1]})}catch(e){}
-      won=(S.tro||[]).filter(function(t){return t.n==U.n&&t.y==y&&before.indexOf(t.c)<0}).map(function(t){return LB[t.c]||t.c});
+      won=unemp?[]:(S.tro||[]).filter(function(t){return t.n==U.n&&t.y==y&&before.indexOf(t.c)<0}).map(function(t){return LB[t.c]||t.c});
     }catch(e){}
     var tb=[];try{tb=table(U.div)||[]}catch(e){}
-    X.rows.push({sn:S.sn||1,y:y,club:U.n,div:U.div,pos:tb.indexOf(i)+1,n:tb.length,f:msForce(U),bal:Math.round((S.bal||0)*10)/10,won:won,fired:!!S.fired});
+    X.rows.push({sn:S.sn||1,y:y,club:unemp?'Desempregado':U.n,div:unemp?'':U.div,pos:unemp?0:tb.indexOf(i)+1,n:unemp?0:tb.length,f:unemp?0:msForce(U),bal:Math.round((S.bal||0)*10)/10,won:won,fired:unemp,unemp:unemp});
   }
   function msAdvance(){
     return new Promise(function(resolve){
@@ -3308,6 +3307,7 @@ setTimeout(check,500);
         var a=S.r;
         try{
           if(S.fired){
+            if(X.unemp){simDay();continue}
             var o=(S.inv||[]).find(function(z){return z&&T[z.i]});
             var j=o?o.i:(S.jobs||[]).find(function(z){return z!=null&&T[z]});
             if(j!=null&&T[j]){
@@ -3341,6 +3341,7 @@ setTimeout(check,500);
         if(S.r<CAL.length&&performance.now()-t0>70){msProgress(X);await msSleep(0);t0=performance.now()}
       }
       if(X.assist){try{msAsAssistant(X)}catch(e){}try{msProgress(X)}catch(e){}}
+      try{msProgress(X)}catch(e){}
     }finally{BULK=false}
     S.q=[];S.um=null;S.st='idle';S.sel=null;S.cd=null;S.pp=null;S.sh=null;
     if(S.r<CAL.length)return {ok:false,err:'A temporada não chegou ao fim.'};
@@ -3359,14 +3360,14 @@ setTimeout(check,500);
     var h='<div class="msh">'+head+'</div><div class="msb">';
     if(X.err)h+='<div class="msw">A simulação parou antes: '+String(X.err).replace(/</g,'&lt;')+'</div>';
     h+='<div class="msst"><span><b>'+rows.length+'</b> temporada'+(rows.length==1?'':'s')+' simulada'+(rows.length==1?'':'s')+'</span>'+
-       '<span>Clube: <b>'+(T[S.u]?T[S.u].n:'—')+'</b></span>'+
+       '<span>Clube: <b>'+(S.fired?'Desempregado':(T[S.u]?T[S.u].n:'—'))+'</b></span>'+
        '<span>Caixa: <b>'+fm(S.bal||0)+'</b></span>'+
        '<span>Títulos: <b>'+totT+'</b></span></div>';
     if(stopped)h+='<div class="msw" style="margin-top:8px">Você pediu para parar: a simulação terminou no fim da temporada '+(last.sn||'')+'.</div>';
     if(rows.length){
       h+='<div style="overflow:auto;max-height:46vh"><table class="mst"><tr><th>Temporada</th><th>Ano</th><th>Clube</th><th>Divisão</th><th>Pos.</th><th class="mshide">Força</th><th>Caixa</th><th>Títulos</th></tr>';
       rows.forEach(function(r){
-        h+='<tr><td>T'+r.sn+'</td><td>'+r.y+'</td><td>'+r.club+(r.fired?' <span class="msmu">(demitido)</span>':'')+'</td><td>'+dv(r.div)+'</td><td>'+(r.pos&&r.pos>0?r.pos+'º'+(r.n?'/'+r.n:''):'—')+'</td><td class="mshide">'+r.f+'</td><td>'+fm(r.bal)+'</td><td>'+(r.won.length?'🏆 '+r.won.join(', '):'—')+'</td></tr>';
+        h+='<tr><td>T'+r.sn+'</td><td>'+r.y+'</td><td>'+r.club+(r.unemp?' <span class="msmu">(desempregado)</span>':r.fired?' <span class="msmu">(demitido)</span>':'')+'</td><td>'+dv(r.div)+'</td><td>'+(r.pos&&r.pos>0?r.pos+'º'+(r.n?'/'+r.n:''):'—')+'</td><td class="mshide">'+r.f+'</td><td>'+fm(r.bal)+'</td><td>'+(r.won.length?'🏆 '+r.won.join(', '):'—')+'</td></tr>';
       });
       h+='</table></div>';
     }
@@ -3405,13 +3406,13 @@ setTimeout(check,500);
     msReport(X);
   }
   async function msLaunch(total,assist,nofire){
-    var X={on:true,total:total,done:0,stop:0,rows:[],phase:'season',t0:Date.now(),err:'',moves:[],assist:!!assist,nofire:!!nofire,asst:{buy:[],sell:[],loan:[],base:[],bld:[],ys:[],scout:0,bicho:0,amid:0,spent:0,earned:0}};
+    var X={on:true,total:total,done:0,stop:0,unemp:!!S.fired,rows:[],phase:'season',t0:Date.now(),err:'',moves:[],assist:!!assist,nofire:!!nofire,asst:{buy:[],sell:[],loan:[],base:[],bld:[],ys:[],scout:0,bicho:0,amid:0,spent:0,earned:0}};
     window.MS=X;
     try{window.MS_NOFIRE=X.nofire?1:0}catch(e){}
     msProgress(X);
     await msSleep(50);
     try{
-      if(S.r>=CAL.length&&!S.fired&&!X.stop){
+      if(S.r>=CAL.length&&!X.stop){
         X.phase='ns';msProgress(X);
         var r0=await msAdvance();
         if(!r0.ok)X.err=r0.err||'Não foi possível começar a próxima temporada.';
